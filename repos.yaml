@@ -5,22 +5,22 @@ repositories:
     transitioned to Agave
   category: Infrastructure
   stats:
-    stars: 14985
+    stars: 14983
     contributors: 351
     last_activity: v1.18.26 (Oct 12, 2024)
     archived: true
-    updated_at: '2026-11-28T18:12:39Z'
+    updated_at: '2026-11-29T12:44:50Z'
     language: Rust
 - name: Agave (validator)
   repo: anza-xyz/agave
   description: Current Solana validator implementation maintained by Anza
   category: Infrastructure
   stats:
-    stars: 2007
+    stars: 2008
     contributors: 357
     last_activity: v4.4.2 (Nov 27, 2026)
     archived: false
-    updated_at: '2026-11-28T23:56:22Z'
+    updated_at: '2026-11-29T06:15:07Z'
     language: Rust
 - name: Solana SDK (Rust)
   repo: anza-xyz/solana-sdk
@@ -66,7 +66,7 @@ repositories:
     contributors: 116
     last_activity: '@solana/wallet-adapter-example@0.18.44 (Oct 06, 2026)'
     archived: false
-    updated_at: '2026-11-23T12:25:04Z'
+    updated_at: '2026-11-29T09:40:20Z'
     language: TypeScript
 - name: Solana Program Library (legacy)
   repo: solana-labs/solana-program-library
@@ -190,7 +190,7 @@ repositories:
     contributors: 45
     last_activity: v2.0.0 (Sep 05, 2026)
     archived: false
-    updated_at: '2026-11-28T18:53:23Z'
+    updated_at: '2026-11-29T14:10:32Z'
     language: Rust
 - name: trident
   repo: Ackee-Blockchain/trident
@@ -288,11 +288,11 @@ repositories:
   category: SDKs & Tooling
   stars: 511
   stats:
-    stars: 703
+    stars: 704
     contributors: 185
     last_activity: v8.6.0 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-11-23T00:12:13Z'
+    updated_at: '2026-11-29T06:26:28Z'
     language: TypeScript
 - name: js
   repo: metaplex-foundation/js
@@ -888,7 +888,7 @@ repositories:
     contributors: 1
     last_activity: solana-arbitrage-bot2 (May 26, 2025)
     archived: false
-    updated_at: '2026-11-20T15:15:02Z'
+    updated_at: '2026-11-29T18:43:35Z'
     language: Rust
 - name: anchor-escrow
   repo: ironaddicteddog/anchor-escrow
@@ -937,11 +937,11 @@ repositories:
   category: DeFi
   stars: 125
   stats:
-    stars: 363
+    stars: 364
     contributors: 15
     last_activity: v11.0.1 (Nov 03, 2026)
     archived: false
-    updated_at: '2026-11-28T10:22:24Z'
+    updated_at: '2026-11-29T08:40:22Z'
     language: Rust
 - name: radar
   repo: Auditware/radar
@@ -2088,11 +2088,11 @@ repositories:
   category: SDKs & Tooling
   stars: 114
   stats:
-    stars: 74
+    stars: 73
     contributors: 1
     last_activity: Last commit (Mar 24, 2026)
     archived: false
-    updated_at: '2026-11-27T16:34:20Z'
+    updated_at: '2026-11-29T13:54:16Z'
     language: null
 - name: solana-pump.fun-bundler
   repo: chris-ruther/solana-pump.fun-bundler
@@ -2114,7 +2114,7 @@ repositories:
   stats:
     stars: 7
     contributors: 1
-    last_activity: Last commit (Nov 22, 2026)
+    last_activity: Last commit (Nov 29, 2026)
     archived: false
     updated_at: '2026-11-22T06:23:53Z'
     language: Python
@@ -2307,11 +2307,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3228
+    stars: 3247
     contributors: 1
     last_activity: Last commit (Nov 26, 2026)
     archived: false
-    updated_at: '2026-11-29T04:46:05Z'
+    updated_at: '2026-11-29T17:50:27Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list
