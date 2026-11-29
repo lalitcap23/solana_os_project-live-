@@ -16,11 +16,11 @@ repositories:
   description: Current Solana validator implementation maintained by Anza
   category: Infrastructure
   stats:
-    stars: 2005
+    stars: 2007
     contributors: 357
     last_activity: v4.4.2 (Nov 27, 2026)
     archived: false
-    updated_at: '2026-11-28T15:52:46Z'
+    updated_at: '2026-11-28T23:56:22Z'
     language: Rust
 - name: Solana SDK (Rust)
   repo: anza-xyz/solana-sdk
@@ -39,11 +39,11 @@ repositories:
     CLI)
   category: SDKs & Tooling
   stats:
-    stars: 5173
+    stars: 5176
     contributors: 389
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-11-28T18:20:28Z'
+    updated_at: '2026-11-29T01:25:49Z'
     language: Rust
 - name: Solana Web3.js (v1.x)
   repo: solana-foundation/solana-web3.js
@@ -118,11 +118,11 @@ repositories:
   description: Jupiter V6 Swap API binaries and releases
   category: DeFi
   stats:
-    stars: 266
+    stars: 267
     contributors: 3
     last_activity: v7.1.5 (Nov 10, 2026)
     archived: false
-    updated_at: '2026-11-16T08:34:04Z'
+    updated_at: '2026-11-29T02:52:00Z'
     language: Dockerfile
 - name: Solana Mobile Stack SDK
   repo: solana-mobile/solana-mobile-stack-sdk
@@ -162,11 +162,11 @@ repositories:
   description: High-performance Python toolkit for Solana (Rust-backed)
   category: SDKs & Tooling
   stats:
-    stars: 453
+    stars: 454
     contributors: 12
     last_activity: 0.29.0 (Aug 13, 2026)
     archived: false
-    updated_at: '2026-11-27T17:20:11Z'
+    updated_at: '2026-11-28T19:45:09Z'
     language: Rust
 - name: anchor
   repo: solana-foundation/anchor
@@ -174,11 +174,11 @@ repositories:
   category: SDKs & Tooling
   stars: 4533
   stats:
-    stars: 5173
+    stars: 5176
     contributors: 389
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-11-28T18:20:28Z'
+    updated_at: '2026-11-29T01:25:49Z'
     language: Rust
 - name: carbon
   repo: sevenlabs-hq/carbon
@@ -203,7 +203,7 @@ repositories:
     contributors: 20
     last_activity: 0.12.0 (Nov 27, 2025)
     archived: false
-    updated_at: '2026-11-20T04:49:38Z'
+    updated_at: '2026-11-29T00:04:43Z'
     language: Rust
 - name: solana-poc-framework
   repo: neodyme-labs/solana-poc-framework
@@ -276,11 +276,11 @@ repositories:
   category: SDKs & Tooling
   stars: 4135
   stats:
-    stars: 4126
+    stars: 4128
     contributors: 12
     last_activity: Last commit (Apr 26, 2023)
     archived: false
-    updated_at: '2026-11-28T15:42:01Z'
+    updated_at: '2026-11-28T23:39:59Z'
     language: TypeScript
 - name: kit
   repo: anza-xyz/kit
@@ -376,7 +376,7 @@ repositories:
     contributors: 72
     last_activity: Last commit (Nov 24, 2026)
     archived: false
-    updated_at: '2026-11-21T14:48:28Z'
+    updated_at: '2026-11-29T00:06:01Z'
     language: Rust
 - name: Solana_Dice_SmartContract
   repo: kinexbt/Solana_Dice_SmartContract
@@ -498,11 +498,11 @@ repositories:
   category: NFTs & Programs
   stars: 3345
   stats:
-    stars: 3350
+    stars: 3351
     contributors: 154
     last_activity: v1.2.0 (Mar 16, 2022)
     archived: false
-    updated_at: '2026-11-28T18:20:33Z'
+    updated_at: '2026-11-28T23:56:20Z'
     language: null
 - name: metaboss
   repo: samuelvanderwaal/metaboss
@@ -823,11 +823,11 @@ repositories:
   category: SDKs & Tooling
   stars: 81
   stats:
-    stars: 95
+    stars: 96
     contributors: 1
     last_activity: Last commit (Jul 07, 2024)
     archived: false
-    updated_at: '2026-11-28T15:15:14Z'
+    updated_at: '2026-11-28T23:36:21Z'
     language: TypeScript
 - name: solana-spl-tutorial
   repo: YosephKS/solana-spl-tutorial
@@ -847,11 +847,11 @@ repositories:
   category: SDKs & Tooling
   stars: 816
   stats:
-    stars: 981
+    stars: 982
     contributors: 38
-    last_activity: Last commit (Nov 27, 2026)
+    last_activity: Last commit (Nov 28, 2026)
     archived: false
-    updated_at: '2026-11-28T05:42:48Z'
+    updated_at: '2026-11-29T03:25:04Z'
     language: Rust
 - name: pirate-bootcamp
   repo: solana-developers/pirate-bootcamp
@@ -1942,7 +1942,7 @@ repositories:
   stars: 206
   stats:
     stars: 214
-    contributors: 8
+    contributors: 7
     last_activity: Last commit (Feb 24, 2026)
     archived: false
     updated_at: '2026-08-24T16:25:58Z'
@@ -2125,11 +2125,11 @@ repositories:
   category: DeFi
   stars: 97
   stats:
-    stars: 150
+    stars: 151
     contributors: 5
     last_activity: v1.0.0 (Mar 02, 2026)
     archived: false
-    updated_at: '2026-11-27T16:31:05Z'
+    updated_at: '2026-11-28T20:45:29Z'
     language: null
 - name: Cascade
   repo: CascadeProtocol/Cascade
@@ -2198,11 +2198,11 @@ repositories:
   category: SDKs & Tooling
   stars: 5058
   stats:
-    stars: 5173
+    stars: 5176
     contributors: 389
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-11-28T18:20:28Z'
+    updated_at: '2026-11-29T01:25:49Z'
     language: Rust
 - name: mobile_app
   repo: anonmesh/mobile_app
@@ -2307,11 +2307,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3222
+    stars: 3228
     contributors: 1
     last_activity: Last commit (Nov 26, 2026)
     archived: false
-    updated_at: '2026-11-28T18:54:02Z'
+    updated_at: '2026-11-29T04:46:05Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list
@@ -2335,7 +2335,7 @@ repositories:
     contributors: 72
     last_activity: Last commit (Nov 24, 2026)
     archived: false
-    updated_at: '2026-11-21T14:48:28Z'
+    updated_at: '2026-11-29T00:06:01Z'
     language: Rust
 - name: coinflip-casino
   repo: xxniiinxx/coinflip-casino
@@ -2628,7 +2628,7 @@ repositories:
     contributors: 1
     last_activity: v1.0.0 (Sep 13, 2026)
     archived: false
-    updated_at: '2026-11-10T22:12:02Z'
+    updated_at: '2026-11-29T02:05:23Z'
     language: TypeScript
 - name: Kaiser.charon
   repo: kaiserern/Kaiser.charon
@@ -2775,11 +2775,11 @@ repositories:
   category: Payments
   stars: 73
   stats:
-    stars: 45
+    stars: 39
     contributors: 1
     last_activity: v0.5.118 (Nov 25, 2026)
     archived: false
-    updated_at: '2026-11-28T11:14:00Z'
+    updated_at: '2026-11-28T23:56:02Z'
     language: TypeScript
 - name: jupiter-v6-atomic-arbitrage-bot
   repo: soderberg65595/jupiter-v6-atomic-arbitrage-bot
