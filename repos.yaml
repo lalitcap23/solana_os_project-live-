@@ -20,7 +20,7 @@ repositories:
     contributors: 357
     last_activity: v4.4.2 (Nov 27, 2026)
     archived: false
-    updated_at: '2026-11-29T06:15:07Z'
+    updated_at: '2026-11-29T22:55:19Z'
     language: Rust
 - name: Solana SDK (Rust)
   repo: anza-xyz/solana-sdk
@@ -43,7 +43,7 @@ repositories:
     contributors: 389
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-11-29T01:25:49Z'
+    updated_at: '2026-11-29T22:54:14Z'
     language: Rust
 - name: Solana Web3.js (v1.x)
   repo: solana-foundation/solana-web3.js
@@ -62,11 +62,11 @@ repositories:
   description: Modular TypeScript wallet adapters and UI components
   category: Wallets & Mobile
   stats:
-    stars: 2030
+    stars: 2031
     contributors: 116
     last_activity: '@solana/wallet-adapter-example@0.18.44 (Oct 06, 2026)'
     archived: false
-    updated_at: '2026-11-29T09:40:20Z'
+    updated_at: '2026-11-30T03:01:22Z'
     language: TypeScript
 - name: Solana Program Library (legacy)
   repo: solana-labs/solana-program-library
@@ -178,7 +178,7 @@ repositories:
     contributors: 389
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-11-29T01:25:49Z'
+    updated_at: '2026-11-29T22:54:14Z'
     language: Rust
 - name: carbon
   repo: sevenlabs-hq/carbon
@@ -849,7 +849,7 @@ repositories:
   stats:
     stars: 982
     contributors: 38
-    last_activity: Last commit (Nov 28, 2026)
+    last_activity: Last commit (Nov 29, 2026)
     archived: false
     updated_at: '2026-11-29T03:25:04Z'
     language: Rust
@@ -937,11 +937,11 @@ repositories:
   category: DeFi
   stars: 125
   stats:
-    stars: 364
+    stars: 365
     contributors: 15
     last_activity: v11.0.1 (Nov 03, 2026)
     archived: false
-    updated_at: '2026-11-29T08:40:22Z'
+    updated_at: '2026-11-29T21:58:58Z'
     language: Rust
 - name: radar
   repo: Auditware/radar
@@ -1562,11 +1562,11 @@ repositories:
   category: SDKs & Tooling
   stars: 51
   stats:
-    stars: 50
+    stars: 51
     contributors: 1
     last_activity: Last commit (Dec 31, 2022)
     archived: false
-    updated_at: '2026-06-14T05:44:53Z'
+    updated_at: '2026-11-30T01:15:13Z'
     language: Rust
 - name: Solana-Arbitrage-Trading-Bot
   repo: ApexArb/Solana-Arbitrage-Trading-Bot
@@ -2114,7 +2114,7 @@ repositories:
   stats:
     stars: 7
     contributors: 1
-    last_activity: Last commit (Nov 29, 2026)
+    last_activity: Last commit (Nov 30, 2026)
     archived: false
     updated_at: '2026-11-22T06:23:53Z'
     language: Python
@@ -2202,7 +2202,7 @@ repositories:
     contributors: 389
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-11-29T01:25:49Z'
+    updated_at: '2026-11-29T22:54:14Z'
     language: Rust
 - name: mobile_app
   repo: anonmesh/mobile_app
@@ -2240,11 +2240,11 @@ repositories:
   category: Wallets & Mobile
   stars: 127
   stats:
-    stars: 196
+    stars: 197
     contributors: 1
     last_activity: Last commit (Nov 07, 2026)
     archived: false
-    updated_at: '2026-11-28T11:39:33Z'
+    updated_at: '2026-11-30T00:23:42Z'
     language: TypeScript
 - name: jup
   repo: jerrywang33/jup
@@ -2307,11 +2307,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3247
+    stars: 3255
     contributors: 1
     last_activity: Last commit (Nov 26, 2026)
     archived: false
-    updated_at: '2026-11-29T17:50:27Z'
+    updated_at: '2026-11-30T05:03:36Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list
