@@ -5,22 +5,22 @@ repositories:
     transitioned to Agave
   category: Infrastructure
   stats:
-    stars: 14982
+    stars: 14983
     contributors: 351
     last_activity: v1.18.26 (Oct 12, 2024)
     archived: true
-    updated_at: '2026-12-03T09:54:18Z'
+    updated_at: '2026-12-04T09:09:53Z'
     language: Rust
 - name: Agave (validator)
   repo: anza-xyz/agave
   description: Current Solana validator implementation maintained by Anza
   category: Infrastructure
   stats:
-    stars: 2011
+    stars: 2013
     contributors: 357
     last_activity: v4.4.2 (Nov 27, 2026)
     archived: false
-    updated_at: '2026-12-03T11:30:36Z'
+    updated_at: '2026-12-04T03:22:35Z'
     language: Rust
 - name: Solana SDK (Rust)
   repo: anza-xyz/solana-sdk
@@ -51,11 +51,11 @@ repositories:
     as @solana/kit)
   category: SDKs & Tooling
   stats:
-    stars: 2777
+    stars: 2779
     contributors: 135
     last_activity: v3.2.1 (Nov 10, 2026)
     archived: false
-    updated_at: '2026-12-03T08:39:33Z'
+    updated_at: '2026-12-03T22:50:08Z'
     language: TypeScript
 - name: Wallet Adapter
   repo: anza-xyz/wallet-adapter
@@ -78,7 +78,7 @@ repositories:
     contributors: 233
     last_activity: stake-pool-v2.0.1 (Nov 20, 2024)
     archived: true
-    updated_at: '2026-12-03T09:54:19Z'
+    updated_at: '2026-12-03T23:24:06Z'
     language: Rust
 - name: SPL Libraries (new org)
   repo: solana-program/libraries
@@ -190,7 +190,7 @@ repositories:
     contributors: 46
     last_activity: v3.0.0 (Dec 02, 2026)
     archived: false
-    updated_at: '2026-11-29T14:10:32Z'
+    updated_at: '2026-12-03T20:29:51Z'
     language: Rust
 - name: trident
   repo: Ackee-Blockchain/trident
@@ -510,11 +510,11 @@ repositories:
   category: NFTs & Programs
   stars: 714
   stats:
-    stars: 713
+    stars: 714
     contributors: 26
     last_activity: v0.49.0 (Apr 23, 2026)
     archived: false
-    updated_at: '2026-11-28T18:20:25Z'
+    updated_at: '2026-12-03T22:50:41Z'
     language: Rust
 - name: metaplex-program-library
   repo: metaplex-foundation/metaplex-program-library
@@ -722,7 +722,7 @@ repositories:
     contributors: 20
     last_activity: Last commit (Nov 04, 2026)
     archived: false
-    updated_at: '2026-12-03T08:49:14Z'
+    updated_at: '2026-12-04T11:16:30Z'
     language: TypeScript
 - name: Solana-Trading-Bot
   repo: henrytirla/Solana-Trading-Bot
@@ -849,7 +849,7 @@ repositories:
   stats:
     stars: 982
     contributors: 38
-    last_activity: Last commit (Dec 02, 2026)
+    last_activity: Last commit (Dec 03, 2026)
     archived: false
     updated_at: '2026-11-29T03:25:04Z'
     language: Rust
@@ -2114,7 +2114,7 @@ repositories:
   stats:
     stars: 7
     contributors: 1
-    last_activity: Last commit (Dec 03, 2026)
+    last_activity: Last commit (Dec 04, 2026)
     archived: false
     updated_at: '2026-11-22T06:23:53Z'
     language: Python
@@ -2166,11 +2166,11 @@ repositories:
   category: DeFi
   stars: 167
   stats:
-    stars: 336
+    stars: 337
     contributors: 12
     last_activity: v1.0.10 (Nov 11, 2026)
     archived: false
-    updated_at: '2026-12-02T13:46:21Z'
+    updated_at: '2026-12-03T19:19:32Z'
     language: TypeScript
 - name: Ros-X402-Node
   repo: homebrewroboticsclub/Ros-X402-Node
@@ -2297,7 +2297,7 @@ repositories:
   stats:
     stars: 1347
     contributors: 47
-    last_activity: 2026-12-02 (Dec 02, 2026)
+    last_activity: 2026-12-04 (Dec 04, 2026)
     archived: false
     updated_at: '2026-12-01T15:33:27Z'
     language: TypeScript
@@ -2307,11 +2307,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3326
+    stars: 3346
     contributors: 1
     last_activity: Last commit (Nov 26, 2026)
     archived: false
-    updated_at: '2026-12-03T12:48:37Z'
+    updated_at: '2026-12-04T12:07:53Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list
@@ -2580,7 +2580,7 @@ repositories:
     contributors: 1
     last_activity: Last commit (Nov 12, 2026)
     archived: false
-    updated_at: '2026-12-01T13:19:20Z'
+    updated_at: '2026-12-04T02:59:25Z'
     language: Python
 - name: AgenC
   repo: tetsuo-ai/AgenC
@@ -2688,7 +2688,7 @@ repositories:
     contributors: 1
     last_activity: Last commit (Nov 12, 2026)
     archived: false
-    updated_at: '2026-12-01T13:19:20Z'
+    updated_at: '2026-12-04T02:59:25Z'
     language: Python
 - name: piprail
   repo: piprail/piprail
@@ -2726,7 +2726,7 @@ repositories:
     contributors: 1
     last_activity: Last commit (Nov 12, 2026)
     archived: false
-    updated_at: '2026-12-01T13:19:20Z'
+    updated_at: '2026-12-04T02:59:25Z'
     language: Python
 - name: jupiter-go
   repo: ilkamo/jupiter-go
@@ -2775,11 +2775,11 @@ repositories:
   category: Payments
   stars: 73
   stats:
-    stars: 40
+    stars: 41
     contributors: 1
     last_activity: v0.5.118 (Nov 25, 2026)
     archived: false
-    updated_at: '2026-12-03T01:39:08Z'
+    updated_at: '2026-12-04T06:33:39Z'
     language: TypeScript
 - name: jupiter-v6-atomic-arbitrage-bot
   repo: soderberg65595/jupiter-v6-atomic-arbitrage-bot
