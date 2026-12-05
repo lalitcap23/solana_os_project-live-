@@ -5,11 +5,11 @@ repositories:
     transitioned to Agave
   category: Infrastructure
   stats:
-    stars: 14983
+    stars: 14982
     contributors: 351
     last_activity: v1.18.26 (Oct 12, 2024)
     archived: true
-    updated_at: '2026-12-04T09:09:53Z'
+    updated_at: '2026-12-05T11:24:47Z'
     language: Rust
 - name: Agave (validator)
   repo: anza-xyz/agave
@@ -39,11 +39,11 @@ repositories:
     CLI)
   category: SDKs & Tooling
   stats:
-    stars: 5174
+    stars: 5175
     contributors: 390
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-12-04T19:41:23Z'
+    updated_at: '2026-12-05T19:18:43Z'
     language: Rust
 - name: Solana Web3.js (v1.x)
   repo: solana-foundation/solana-web3.js
@@ -174,11 +174,11 @@ repositories:
   category: SDKs & Tooling
   stars: 4533
   stats:
-    stars: 5174
+    stars: 5175
     contributors: 390
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-12-04T19:41:23Z'
+    updated_at: '2026-12-05T19:18:43Z'
     language: Rust
 - name: carbon
   repo: sevenlabs-hq/carbon
@@ -372,11 +372,11 @@ repositories:
   category: SDKs & Tooling
   stars: 1247
   stats:
-    stars: 1434
+    stars: 1435
     contributors: 72
     last_activity: Last commit (Dec 02, 2026)
     archived: false
-    updated_at: '2026-12-03T08:49:41Z'
+    updated_at: '2026-12-05T19:18:45Z'
     language: Rust
 - name: Solana_Dice_SmartContract
   repo: kinexbt/Solana_Dice_SmartContract
@@ -455,11 +455,11 @@ repositories:
   category: SDKs & Tooling
   stars: 293
   stats:
-    stars: 605
+    stars: 604
     contributors: 2
     last_activity: Last commit (Dec 06, 2025)
     archived: false
-    updated_at: '2026-11-20T04:49:17Z'
+    updated_at: '2026-12-05T15:46:33Z'
     language: null
 - name: Pumpfun-solana-smart-contract
   repo: cutupdev/Pumpfun-solana-smart-contract
@@ -486,11 +486,11 @@ repositories:
   category: SDKs & Tooling
   stars: 263
   stats:
-    stars: 299
+    stars: 298
     contributors: 4
     last_activity: v1.0.0 (Jul 02, 2025)
     archived: false
-    updated_at: '2026-10-23T06:45:36Z'
+    updated_at: '2026-12-05T15:46:02Z'
     language: Go
 - name: metaplex
   repo: metaplex-foundation/metaplex
@@ -609,11 +609,11 @@ repositories:
   category: DeFi
   stars: 187
   stats:
-    stars: 206
+    stars: 205
     contributors: 2
     last_activity: v0.1.6 (Jul 18, 2025)
     archived: false
-    updated_at: '2026-11-27T04:39:35Z'
+    updated_at: '2026-12-05T15:46:07Z'
     language: TypeScript
 - name: espresso-cash-public
   repo: espresso-cash/espresso-cash-public
@@ -718,11 +718,11 @@ repositories:
   category: NFTs & Programs
   stars: 517
   stats:
-    stars: 656
+    stars: 657
     contributors: 20
     last_activity: Last commit (Nov 04, 2026)
     archived: false
-    updated_at: '2026-12-04T11:16:30Z'
+    updated_at: '2026-12-05T08:57:45Z'
     language: TypeScript
 - name: Solana-Trading-Bot
   repo: henrytirla/Solana-Trading-Bot
@@ -847,11 +847,11 @@ repositories:
   category: SDKs & Tooling
   stars: 816
   stats:
-    stars: 982
+    stars: 983
     contributors: 38
     last_activity: Last commit (Dec 04, 2026)
     archived: false
-    updated_at: '2026-11-29T03:25:04Z'
+    updated_at: '2026-12-05T18:50:03Z'
     language: Rust
 - name: pirate-bootcamp
   repo: solana-developers/pirate-bootcamp
@@ -859,11 +859,11 @@ repositories:
   category: DeFi
   stars: 315
   stats:
-    stars: 336
+    stars: 338
     contributors: 4
     last_activity: Last commit (Sep 05, 2023)
     archived: false
-    updated_at: '2026-12-02T23:21:34Z'
+    updated_at: '2026-12-05T06:45:34Z'
     language: C#
 - name: solana-escrow
   repo: paul-schaaf/solana-escrow
@@ -2198,11 +2198,11 @@ repositories:
   category: SDKs & Tooling
   stars: 5058
   stats:
-    stars: 5174
+    stars: 5175
     contributors: 390
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-12-04T19:41:23Z'
+    updated_at: '2026-12-05T19:18:43Z'
     language: Rust
 - name: mobile_app
   repo: anonmesh/mobile_app
@@ -2307,11 +2307,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3350
+    stars: 3365
     contributors: 1
     last_activity: Last commit (Nov 26, 2026)
     archived: false
-    updated_at: '2026-12-05T00:44:15Z'
+    updated_at: '2026-12-05T18:21:45Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list
@@ -2331,11 +2331,11 @@ repositories:
   category: SDKs & Tooling
   stars: 1416
   stats:
-    stars: 1434
+    stars: 1435
     contributors: 72
     last_activity: Last commit (Dec 02, 2026)
     archived: false
-    updated_at: '2026-12-03T08:49:41Z'
+    updated_at: '2026-12-05T19:18:45Z'
     language: Rust
 - name: coinflip-casino
   repo: xxniiinxx/coinflip-casino
