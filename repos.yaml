@@ -16,11 +16,11 @@ repositories:
   description: Current Solana validator implementation maintained by Anza
   category: Infrastructure
   stats:
-    stars: 2010
+    stars: 2011
     contributors: 357
     last_activity: v4.4.2 (Nov 27, 2026)
     archived: false
-    updated_at: '2026-12-06T17:30:59Z'
+    updated_at: '2026-12-07T03:55:49Z'
     language: Rust
 - name: Solana SDK (Rust)
   repo: anza-xyz/solana-sdk
@@ -718,11 +718,11 @@ repositories:
   category: NFTs & Programs
   stars: 517
   stats:
-    stars: 657
+    stars: 658
     contributors: 20
     last_activity: Last commit (Nov 04, 2026)
     archived: false
-    updated_at: '2026-12-05T08:57:45Z'
+    updated_at: '2026-12-07T04:38:00Z'
     language: TypeScript
 - name: Solana-Trading-Bot
   repo: henrytirla/Solana-Trading-Bot
@@ -2242,7 +2242,7 @@ repositories:
   stats:
     stars: 198
     contributors: 1
-    last_activity: No releases
+    last_activity: Last commit (Nov 07, 2026)
     archived: false
     updated_at: '2026-11-30T17:35:06Z'
     language: TypeScript
@@ -2307,11 +2307,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3385
+    stars: 3391
     contributors: 1
     last_activity: Last commit (Nov 26, 2026)
     archived: false
-    updated_at: '2026-12-06T19:38:57Z'
+    updated_at: '2026-12-07T05:14:40Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list
