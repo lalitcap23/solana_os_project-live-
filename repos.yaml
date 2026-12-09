@@ -18,7 +18,7 @@ repositories:
   stats:
     stars: 2014
     contributors: 357
-    last_activity: v4.4.2 (Nov 27, 2026)
+    last_activity: v4.5.0 (Dec 08, 2026)
     archived: false
     updated_at: '2026-12-08T19:53:17Z'
     language: Rust
@@ -43,7 +43,7 @@ repositories:
     contributors: 392
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-12-06T14:49:24Z'
+    updated_at: '2026-12-09T05:16:24Z'
     language: Rust
 - name: Solana Web3.js (v1.x)
   repo: solana-foundation/solana-web3.js
@@ -74,11 +74,11 @@ repositories:
     to new org
   category: Programs (SPL)
   stats:
-    stars: 4244
+    stars: 4243
     contributors: 233
     last_activity: stake-pool-v2.0.1 (Nov 20, 2024)
     archived: true
-    updated_at: '2026-12-08T10:39:51Z'
+    updated_at: '2026-12-09T03:00:26Z'
     language: Rust
 - name: SPL Libraries (new org)
   repo: solana-program/libraries
@@ -178,7 +178,7 @@ repositories:
     contributors: 392
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-12-06T14:49:24Z'
+    updated_at: '2026-12-09T05:16:24Z'
     language: Rust
 - name: carbon
   repo: sevenlabs-hq/carbon
@@ -2166,11 +2166,11 @@ repositories:
   category: DeFi
   stars: 167
   stats:
-    stars: 339
+    stars: 340
     contributors: 12
     last_activity: v1.0.10 (Nov 11, 2026)
     archived: false
-    updated_at: '2026-12-08T18:03:03Z'
+    updated_at: '2026-12-08T23:25:02Z'
     language: TypeScript
 - name: Ros-X402-Node
   repo: homebrewroboticsclub/Ros-X402-Node
@@ -2202,7 +2202,7 @@ repositories:
     contributors: 392
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-12-06T14:49:24Z'
+    updated_at: '2026-12-09T05:16:24Z'
     language: Rust
 - name: mobile_app
   repo: anonmesh/mobile_app
@@ -2295,11 +2295,11 @@ repositories:
   category: SDKs & Tooling
   stars: 1330
   stats:
-    stars: 1347
+    stars: 1346
     contributors: 47
     last_activity: 2026-12-07 (Dec 07, 2026)
     archived: false
-    updated_at: '2026-12-01T15:33:27Z'
+    updated_at: '2026-12-09T03:00:29Z'
     language: TypeScript
 - name: solana-mcp-vybe
   repo: vybenetwork/solana-mcp-vybe
@@ -2307,11 +2307,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3423
+    stars: 3426
     contributors: 1
     last_activity: Last commit (Nov 26, 2026)
     archived: false
-    updated_at: '2026-12-08T20:15:18Z'
+    updated_at: '2026-12-09T08:46:02Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list
@@ -2576,11 +2576,11 @@ repositories:
   category: SDKs & Tooling
   stars: 132
   stats:
-    stars: 258
+    stars: 257
     contributors: 1
     last_activity: Last commit (Nov 12, 2026)
     archived: false
-    updated_at: '2026-12-06T12:10:28Z'
+    updated_at: '2026-12-09T05:22:20Z'
     language: Python
 - name: AgenC
   repo: tetsuo-ai/AgenC
@@ -2684,11 +2684,11 @@ repositories:
   category: SDKs & Tooling
   stars: 230
   stats:
-    stars: 258
+    stars: 257
     contributors: 1
     last_activity: Last commit (Nov 12, 2026)
     archived: false
-    updated_at: '2026-12-06T12:10:28Z'
+    updated_at: '2026-12-09T05:22:20Z'
     language: Python
 - name: piprail
   repo: piprail/piprail
@@ -2722,11 +2722,11 @@ repositories:
   category: SDKs & Tooling
   stars: 239
   stats:
-    stars: 258
+    stars: 257
     contributors: 1
     last_activity: Last commit (Nov 12, 2026)
     archived: false
-    updated_at: '2026-12-06T12:10:28Z'
+    updated_at: '2026-12-09T05:22:20Z'
     language: Python
 - name: jupiter-go
   repo: ilkamo/jupiter-go
