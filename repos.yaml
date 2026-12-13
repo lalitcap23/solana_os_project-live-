@@ -16,11 +16,11 @@ repositories:
   description: Current Solana validator implementation maintained by Anza
   category: Infrastructure
   stats:
-    stars: 2019
+    stars: 2022
     contributors: 357
     last_activity: v4.5.0 (Dec 08, 2026)
     archived: false
-    updated_at: '2026-12-12T03:54:25Z'
+    updated_at: '2026-12-13T02:19:30Z'
     language: Rust
 - name: Solana SDK (Rust)
   repo: anza-xyz/solana-sdk
@@ -78,7 +78,7 @@ repositories:
     contributors: 233
     last_activity: stake-pool-v2.0.1 (Nov 20, 2024)
     archived: true
-    updated_at: '2026-12-11T11:22:32Z'
+    updated_at: '2026-12-12T20:51:34Z'
     language: Rust
 - name: SPL Libraries (new org)
   repo: solana-program/libraries
@@ -288,11 +288,11 @@ repositories:
   category: SDKs & Tooling
   stars: 511
   stats:
-    stars: 703
+    stars: 704
     contributors: 186
     last_activity: v8.6.0 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-12-02T09:26:50Z'
+    updated_at: '2026-12-13T02:09:09Z'
     language: TypeScript
 - name: js
   repo: metaplex-foundation/js
@@ -313,11 +313,11 @@ repositories:
   category: SDKs & Tooling
   stars: 329
   stats:
-    stars: 382
+    stars: 383
     contributors: 12
     last_activity: Last commit (Jun 03, 2026)
     archived: false
-    updated_at: '2026-12-10T03:26:55Z'
+    updated_at: '2026-12-12T08:29:44Z'
     language: TypeScript
 - name: gill
   repo: DecalLabs/gill
@@ -498,11 +498,11 @@ repositories:
   category: NFTs & Programs
   stars: 3345
   stats:
-    stars: 3350
+    stars: 3351
     contributors: 154
     last_activity: v1.2.0 (Mar 16, 2022)
     archived: false
-    updated_at: '2026-12-12T03:53:42Z'
+    updated_at: '2026-12-12T10:16:43Z'
     language: null
 - name: metaboss
   repo: samuelvanderwaal/metaboss
@@ -510,11 +510,11 @@ repositories:
   category: NFTs & Programs
   stars: 714
   stats:
-    stars: 714
+    stars: 715
     contributors: 26
     last_activity: v0.49.0 (Apr 23, 2026)
     archived: false
-    updated_at: '2026-12-03T22:50:41Z'
+    updated_at: '2026-12-12T22:49:54Z'
     language: Rust
 - name: metaplex-program-library
   repo: metaplex-foundation/metaplex-program-library
@@ -522,11 +522,11 @@ repositories:
   category: NFTs & Programs
   stars: 634
   stats:
-    stars: 645
+    stars: 644
     contributors: 64
     last_activity: Last commit (Oct 26, 2026)
     archived: false
-    updated_at: '2026-12-06T18:56:36Z'
+    updated_at: '2026-12-12T05:02:55Z'
     language: Rust
 - name: treat-toolbox
   repo: theskeletoncrew/treat-toolbox
@@ -848,10 +848,10 @@ repositories:
   stars: 816
   stats:
     stars: 983
-    contributors: 38
-    last_activity: Last commit (Dec 11, 2026)
+    contributors: 39
+    last_activity: Last commit (Dec 13, 2026)
     archived: false
-    updated_at: '2026-12-11T21:39:08Z'
+    updated_at: '2026-12-13T03:04:48Z'
     language: Rust
 - name: pirate-bootcamp
   repo: solana-developers/pirate-bootcamp
@@ -937,11 +937,11 @@ repositories:
   category: DeFi
   stars: 125
   stats:
-    stars: 369
+    stars: 368
     contributors: 15
     last_activity: v12.0.1 (Dec 08, 2026)
     archived: false
-    updated_at: '2026-12-08T22:41:55Z'
+    updated_at: '2026-12-12T05:37:29Z'
     language: Rust
 - name: radar
   repo: Auditware/radar
@@ -1424,11 +1424,11 @@ repositories:
   category: DeFi
   stars: 77
   stats:
-    stars: 193
+    stars: 192
     contributors: 13
     last_activity: v7.0.0 (Dec 02, 2026)
     archived: false
-    updated_at: '2026-12-04T20:13:09Z'
+    updated_at: '2026-12-12T18:44:51Z'
     language: Rust
 - name: solana-txn
   repo: JoshuaSum/solana-txn
@@ -2114,7 +2114,7 @@ repositories:
   stats:
     stars: 7
     contributors: 1
-    last_activity: Last commit (Dec 04, 2026)
+    last_activity: Last commit (Dec 12, 2026)
     archived: false
     updated_at: '2026-11-22T06:23:53Z'
     language: Python
@@ -2307,11 +2307,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3461
+    stars: 3469
     contributors: 1
     last_activity: Last commit (Nov 26, 2026)
     archived: false
-    updated_at: '2026-12-12T04:47:16Z'
+    updated_at: '2026-12-13T00:43:37Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list
@@ -2764,7 +2764,7 @@ repositories:
   stats:
     stars: 23
     contributors: 4
-    last_activity: Last commit (Dec 10, 2026)
+    last_activity: Last commit (Dec 12, 2026)
     archived: false
     updated_at: '2026-12-11T22:10:45Z'
     language: TypeScript
@@ -2775,11 +2775,11 @@ repositories:
   category: Payments
   stars: 73
   stats:
-    stars: 40
+    stars: 28
     contributors: 1
     last_activity: v0.5.118 (Nov 25, 2026)
     archived: false
-    updated_at: '2026-12-12T04:33:49Z'
+    updated_at: '2026-12-12T06:06:52Z'
     language: TypeScript
 - name: jupiter-v6-atomic-arbitrage-bot
   repo: soderberg65595/jupiter-v6-atomic-arbitrage-bot
