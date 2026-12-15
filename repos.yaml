@@ -5,33 +5,33 @@ repositories:
     transitioned to Agave
   category: Infrastructure
   stats:
-    stars: 14975
+    stars: 14976
     contributors: 351
     last_activity: v1.18.26 (Oct 12, 2024)
     archived: true
-    updated_at: '2026-12-13T23:48:57Z'
+    updated_at: '2026-12-15T08:46:41Z'
     language: Rust
 - name: Agave (validator)
   repo: anza-xyz/agave
   description: Current Solana validator implementation maintained by Anza
   category: Infrastructure
   stats:
-    stars: 2021
-    contributors: 357
+    stars: 2022
+    contributors: 358
     last_activity: v4.5.0 (Dec 08, 2026)
     archived: false
-    updated_at: '2026-12-13T11:15:37Z'
+    updated_at: '2026-12-14T08:16:03Z'
     language: Rust
 - name: Solana SDK (Rust)
   repo: anza-xyz/solana-sdk
   description: Rust SDK used by on-chain program developers and the Agave validator
   category: SDKs & Tooling
   stats:
-    stars: 270
+    stars: 269
     contributors: 192
-    last_activity: vote-interface@v9.0.0 (Dec 03, 2026)
+    last_activity: vote-interface@v10.0.0 (Dec 14, 2026)
     archived: false
-    updated_at: '2026-12-13T16:13:10Z'
+    updated_at: '2026-12-15T06:54:51Z'
     language: Rust
 - name: Anchor
   repo: coral-xyz/anchor
@@ -66,7 +66,7 @@ repositories:
     contributors: 116
     last_activity: '@solana/wallet-adapter-example@0.18.44 (Oct 06, 2026)'
     archived: false
-    updated_at: '2026-12-10T15:38:17Z'
+    updated_at: '2026-12-15T02:58:40Z'
     language: TypeScript
 - name: Solana Program Library (legacy)
   repo: solana-labs/solana-program-library
@@ -74,11 +74,11 @@ repositories:
     to new org
   category: Programs (SPL)
   stats:
-    stars: 4242
+    stars: 4240
     contributors: 233
     last_activity: stake-pool-v2.0.1 (Nov 20, 2024)
     archived: true
-    updated_at: '2026-12-12T20:51:34Z'
+    updated_at: '2026-12-15T07:31:21Z'
     language: Rust
 - name: SPL Libraries (new org)
   repo: solana-program/libraries
@@ -153,7 +153,7 @@ repositories:
   stats:
     stars: 99
     contributors: 10
-    last_activity: v0.4.0 (Oct 06, 2025)
+    last_activity: '@solana-mobile/seed-vault-lib@0.4.2 (Dec 14, 2026)'
     archived: false
     updated_at: '2026-12-10T03:33:14Z'
     language: Kotlin
@@ -276,11 +276,11 @@ repositories:
   category: SDKs & Tooling
   stars: 4135
   stats:
-    stars: 4129
+    stars: 4128
     contributors: 12
     last_activity: Last commit (Apr 26, 2023)
     archived: false
-    updated_at: '2026-12-13T12:41:23Z'
+    updated_at: '2026-12-15T02:47:43Z'
     language: TypeScript
 - name: kit
   repo: anza-xyz/kit
@@ -373,8 +373,8 @@ repositories:
   stars: 1247
   stats:
     stars: 1438
-    contributors: 72
-    last_activity: Last commit (Dec 10, 2026)
+    contributors: 74
+    last_activity: Last commit (Dec 14, 2026)
     archived: false
     updated_at: '2026-12-13T16:26:29Z'
     language: Rust
@@ -467,7 +467,13 @@ repositories:
     pump fun smart contract source code'
   category: SDKs & Tooling
   stars: 289
-  stats: null
+  stats:
+    stars: 129
+    contributors: 1
+    last_activity: Last commit (Dec 21, 2025)
+    archived: false
+    updated_at: '2026-12-14T13:23:47Z'
+    language: TypeScript
 - name: anchorpy
   repo: kevinheavey/anchorpy
   description: The Python Anchor client.
@@ -522,11 +528,11 @@ repositories:
   category: NFTs & Programs
   stars: 634
   stats:
-    stars: 644
+    stars: 645
     contributors: 64
     last_activity: Last commit (Oct 26, 2026)
     archived: false
-    updated_at: '2026-12-12T05:02:55Z'
+    updated_at: '2026-12-14T08:39:36Z'
     language: Rust
 - name: treat-toolbox
   repo: theskeletoncrew/treat-toolbox
@@ -848,8 +854,8 @@ repositories:
   stars: 816
   stats:
     stars: 983
-    contributors: 39
-    last_activity: Last commit (Dec 13, 2026)
+    contributors: 38
+    last_activity: Last commit (Dec 14, 2026)
     archived: false
     updated_at: '2026-12-13T03:04:48Z'
     language: Rust
@@ -871,11 +877,11 @@ repositories:
   category: DeFi
   stars: 312
   stats:
-    stars: 308
+    stars: 307
     contributors: 3
     last_activity: Last commit (Jan 23, 2022)
     archived: true
-    updated_at: '2026-11-28T18:12:36Z'
+    updated_at: '2026-12-14T21:59:03Z'
     language: TypeScript
 - name: Solana-Arbitrage-Bot
   repo: ChangeYourself0613/Solana-Arbitrage-Bot
@@ -937,11 +943,11 @@ repositories:
   category: DeFi
   stars: 125
   stats:
-    stars: 368
+    stars: 369
     contributors: 15
     last_activity: v12.0.1 (Dec 08, 2026)
     archived: false
-    updated_at: '2026-12-12T05:37:29Z'
+    updated_at: '2026-12-15T03:25:19Z'
     language: Rust
 - name: radar
   repo: Auditware/radar
@@ -1113,11 +1119,11 @@ repositories:
   category: SDKs & Tooling
   stars: 51
   stats:
-    stars: 79
+    stars: 80
     contributors: 13
     last_activity: v0.30.0 (Feb 25, 2026)
     archived: false
-    updated_at: '2026-10-27T16:50:17Z'
+    updated_at: '2026-12-14T17:20:47Z'
     language: Rust
 - name: Solana-Unreal-SDK
   repo: Bifrost-Technologies/Solana-Unreal-SDK
@@ -1160,7 +1166,13 @@ repositories:
     pump fun smart contract (token2022, raydium cpmm)'
   category: SDKs & Tooling
   stars: 195
-  stats: null
+  stats:
+    stars: 19
+    contributors: 1
+    last_activity: Last commit (Jun 30, 2025)
+    archived: false
+    updated_at: '2026-12-14T13:23:46Z'
+    language: Rust
 - name: Solana-Arbitrage-Bot
   repo: AV1080p/Solana-Arbitrage-Bot
   description: Solana Arbitrage Bot on Pump Swap, Raydium, Orca, Meteora swap program
@@ -1230,13 +1242,25 @@ repositories:
   description: 'Solana token staking smart contract '
   category: SDKs & Tooling
   stars: 144
-  stats: null
+  stats:
+    stars: 12
+    contributors: 1
+    last_activity: Last commit (Dec 21, 2025)
+    archived: false
+    updated_at: '2026-12-14T13:23:51Z'
+    language: TypeScript
 - name: Solana-Token-Presale-Smart-Contract
   repo: cutupdev/Solana-Token-Presale-Smart-Contract
   description: Solana presale smart contract
   category: SDKs & Tooling
   stars: 144
-  stats: null
+  stats:
+    stars: 12
+    contributors: 1
+    last_activity: Last commit (Jun 27, 2025)
+    archived: false
+    updated_at: '2026-12-14T13:23:50Z'
+    language: TypeScript
 - name: poseidon
   repo: Turbin3/poseidon
   description: A Transpiler to convert your Solana programs from Typescript to Anchor
@@ -1999,11 +2023,11 @@ repositories:
   category: SDKs & Tooling
   stars: 106
   stats:
-    stars: 168
+    stars: 167
     contributors: 1
-    last_activity: Last commit (Dec 11, 2026)
+    last_activity: Last commit (Dec 14, 2026)
     archived: false
-    updated_at: '2026-12-11T19:20:13Z'
+    updated_at: '2026-12-14T07:26:05Z'
     language: TypeScript
 - name: solana-token-stats-metadata-api
   repo: vybenetwork/solana-token-stats-metadata-api
@@ -2015,11 +2039,11 @@ repositories:
   category: SDKs & Tooling
   stars: 105
   stats:
-    stars: 164
+    stars: 163
     contributors: 1
-    last_activity: Last commit (Dec 11, 2026)
+    last_activity: Last commit (Dec 14, 2026)
     archived: false
-    updated_at: '2026-12-11T19:20:13Z'
+    updated_at: '2026-12-14T07:26:07Z'
     language: TypeScript
 - name: solana-historical-trade-data-api
   repo: vybenetwork/solana-historical-trade-data-api
@@ -2031,11 +2055,11 @@ repositories:
   category: SDKs & Tooling
   stars: 104
   stats:
-    stars: 167
+    stars: 166
     contributors: 1
-    last_activity: Last commit (Dec 11, 2026)
+    last_activity: Last commit (Dec 14, 2026)
     archived: false
-    updated_at: '2026-12-11T19:20:13Z'
+    updated_at: '2026-12-14T07:26:06Z'
     language: TypeScript
 - name: solana-stablecoin
   repo: mooooncity/solana-stablecoin
@@ -2071,7 +2095,13 @@ repositories:
     pump fun smart contract source code'
   category: SDKs & Tooling
   stars: 352
-  stats: null
+  stats:
+    stars: 129
+    contributors: 1
+    last_activity: Last commit (Dec 21, 2025)
+    archived: false
+    updated_at: '2026-12-14T13:23:47Z'
+    language: TypeScript
 - name: prediction-market-smart-contract-solana-evm
   repo: L9T-Development/prediction-market-smart-contract-solana-evm
   description: Advanced Prediction Market Smart Contract for Solana. This Prediction
@@ -2166,11 +2196,11 @@ repositories:
   category: DeFi
   stars: 167
   stats:
-    stars: 342
+    stars: 341
     contributors: 12
     last_activity: v1.0.10 (Nov 11, 2026)
     archived: false
-    updated_at: '2026-12-13T07:24:40Z'
+    updated_at: '2026-12-15T03:42:36Z'
     language: TypeScript
 - name: Ros-X402-Node
   repo: homebrewroboticsclub/Ros-X402-Node
@@ -2242,7 +2272,7 @@ repositories:
   stats:
     stars: 198
     contributors: 1
-    last_activity: Last commit (Dec 11, 2026)
+    last_activity: Last commit (Dec 14, 2026)
     archived: false
     updated_at: '2026-11-30T17:35:06Z'
     language: TypeScript
@@ -2307,11 +2337,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3480
+    stars: 3492
     contributors: 1
-    last_activity: Last commit (Dec 13, 2026)
+    last_activity: Last commit (Dec 14, 2026)
     archived: false
-    updated_at: '2026-12-13T22:53:07Z'
+    updated_at: '2026-12-15T05:53:59Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list
@@ -2332,8 +2362,8 @@ repositories:
   stars: 1416
   stats:
     stars: 1438
-    contributors: 72
-    last_activity: Last commit (Dec 10, 2026)
+    contributors: 74
+    last_activity: Last commit (Dec 14, 2026)
     archived: false
     updated_at: '2026-12-13T16:26:29Z'
     language: Rust
@@ -2373,7 +2403,7 @@ repositories:
   stats:
     stars: 8
     contributors: 1
-    last_activity: Last commit (Sep 29, 2026)
+    last_activity: Last commit (Dec 15, 2026)
     archived: false
     updated_at: '2026-11-18T15:42:57Z'
     language: JavaScript
@@ -2439,11 +2469,11 @@ repositories:
   category: Wallets & Mobile
   stars: 204
   stats:
-    stars: 213
+    stars: 214
     contributors: 330
     last_activity: release/mainnet-v1.4.6 (Dec 13, 2026)
     archived: false
-    updated_at: '2026-11-28T03:30:49Z'
+    updated_at: '2026-12-14T11:08:25Z'
     language: Rust
 - name: solana-mmaker
   repo: gianlucamazza/solana-mmaker
@@ -2466,11 +2496,11 @@ repositories:
   category: Wallets & Mobile
   stars: 6
   stats:
-    stars: 139
+    stars: 134
     contributors: 2
     last_activity: v1.0.1 (Oct 13, 2026)
     archived: false
-    updated_at: '2026-11-16T07:03:45Z'
+    updated_at: '2026-12-15T06:38:14Z'
     language: Dart
 - name: solana-trading-bot-v3
   repo: wwwwwwworld/solana-trading-bot-v3
@@ -2536,7 +2566,7 @@ repositories:
   stars: 69
   stats:
     stars: 79
-    contributors: 17
+    contributors: 18
     last_activity: v2.0.0 (Oct 01, 2026)
     archived: false
     updated_at: '2026-12-13T21:58:43Z'
@@ -2576,11 +2606,11 @@ repositories:
   category: SDKs & Tooling
   stars: 132
   stats:
-    stars: 255
+    stars: 257
     contributors: 1
     last_activity: Last commit (Nov 12, 2026)
     archived: false
-    updated_at: '2026-12-14T01:16:01Z'
+    updated_at: '2026-12-14T21:39:17Z'
     language: Python
 - name: AgenC
   repo: tetsuo-ai/AgenC
@@ -2593,7 +2623,7 @@ repositories:
     contributors: 8
     last_activity: v1.0.0 (Mar 18, 2026)
     archived: false
-    updated_at: '2026-12-14T00:34:35Z'
+    updated_at: '2026-12-15T00:10:04Z'
     language: TypeScript
 - name: memecoin-trading-bot
   repo: slightlyuseless/memecoin-trading-bot
@@ -2624,11 +2654,11 @@ repositories:
   category: DeFi
   stars: 6
   stats:
-    stars: 15
+    stars: 16
     contributors: 1
     last_activity: v1.0.0 (Sep 13, 2026)
     archived: false
-    updated_at: '2026-11-29T02:05:23Z'
+    updated_at: '2026-12-14T19:20:12Z'
     language: TypeScript
 - name: Kaiser.charon
   repo: kaiserern/Kaiser.charon
@@ -2637,11 +2667,11 @@ repositories:
   category: DeFi
   stars: 70
   stats:
-    stars: 80
+    stars: 81
     contributors: 2
     last_activity: Last commit (Oct 25, 2026)
     archived: false
-    updated_at: '2026-11-24T16:53:02Z'
+    updated_at: '2026-12-14T11:36:10Z'
     language: JavaScript
 - name: solana-sniper-bot
   repo: wcoxptzhhdbo/solana-sniper-bot
@@ -2684,11 +2714,11 @@ repositories:
   category: SDKs & Tooling
   stars: 230
   stats:
-    stars: 255
+    stars: 257
     contributors: 1
     last_activity: Last commit (Nov 12, 2026)
     archived: false
-    updated_at: '2026-12-14T01:16:01Z'
+    updated_at: '2026-12-14T21:39:17Z'
     language: Python
 - name: piprail
   repo: piprail/piprail
@@ -2722,11 +2752,11 @@ repositories:
   category: SDKs & Tooling
   stars: 239
   stats:
-    stars: 255
+    stars: 257
     contributors: 1
     last_activity: Last commit (Nov 12, 2026)
     archived: false
-    updated_at: '2026-12-14T01:16:01Z'
+    updated_at: '2026-12-14T21:39:17Z'
     language: Python
 - name: jupiter-go
   repo: ilkamo/jupiter-go
@@ -2775,11 +2805,11 @@ repositories:
   category: Payments
   stars: 73
   stats:
-    stars: 28
+    stars: 26
     contributors: 1
     last_activity: v0.5.118 (Nov 25, 2026)
     archived: false
-    updated_at: '2026-12-12T06:06:52Z'
+    updated_at: '2026-12-15T05:14:17Z'
     language: TypeScript
 - name: jupiter-v6-atomic-arbitrage-bot
   repo: soderberg65595/jupiter-v6-atomic-arbitrage-bot
@@ -2825,12 +2855,26 @@ repositories:
   category: Wallets & Mobile
   stars: 85
   stats:
-    stars: 85
+    stars: 86
     contributors: 3
     last_activity: v0.1.0 (Nov 11, 2026)
     archived: false
-    updated_at: '2026-12-10T23:06:40Z'
+    updated_at: '2026-12-14T16:02:17Z'
     language: TypeScript
+- name: bitcode
+  repo: sumjainceo/bitcode
+  description: Solana tokens encrypted to Bitcoin keys. Bitcoin-signed issuance, ElGamal-on-secp256k1
+    balances, BTC-quoted pairs and Bitcoin-anchored records. Rust core, Anchor program,
+    TypeScript SDK.
+  category: SDKs & Tooling
+  stars: 122
+  stats:
+    stars: 122
+    contributors: 1
+    last_activity: Last commit (Dec 14, 2026)
+    archived: false
+    updated_at: '2026-12-14T17:43:33Z'
+    language: Rust
 search_queries:
 - solana framework language:rust stars:>50
 - solana sdk language:typescript stars:>20
