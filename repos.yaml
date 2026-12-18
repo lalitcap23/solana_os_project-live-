@@ -5,22 +5,22 @@ repositories:
     transitioned to Agave
   category: Infrastructure
   stats:
-    stars: 14974
+    stars: 14973
     contributors: 351
     last_activity: v1.18.26 (Oct 12, 2024)
     archived: true
-    updated_at: '2026-12-17T02:19:12Z'
+    updated_at: '2026-12-18T08:01:53Z'
     language: Rust
 - name: Agave (validator)
   repo: anza-xyz/agave
   description: Current Solana validator implementation maintained by Anza
   category: Infrastructure
   stats:
-    stars: 2022
+    stars: 2023
     contributors: 358
     last_activity: v4.5.0 (Dec 08, 2026)
     archived: false
-    updated_at: '2026-12-17T17:12:00Z'
+    updated_at: '2026-12-18T16:32:05Z'
     language: Rust
 - name: Solana SDK (Rust)
   repo: anza-xyz/solana-sdk
@@ -29,7 +29,7 @@ repositories:
   stats:
     stars: 269
     contributors: 193
-    last_activity: address@v2.10.0 (Dec 17, 2026)
+    last_activity: instruction-view@v3.1.0 (Dec 18, 2026)
     archived: false
     updated_at: '2026-12-15T06:54:51Z'
     language: Rust
@@ -74,11 +74,11 @@ repositories:
     to new org
   category: Programs (SPL)
   stats:
-    stars: 4241
+    stars: 4240
     contributors: 233
     last_activity: stake-pool-v2.0.1 (Nov 20, 2024)
     archived: true
-    updated_at: '2026-12-17T03:09:26Z'
+    updated_at: '2026-12-18T08:02:01Z'
     language: Rust
 - name: SPL Libraries (new org)
   repo: solana-program/libraries
@@ -853,11 +853,11 @@ repositories:
   category: SDKs & Tooling
   stars: 816
   stats:
-    stars: 984
+    stars: 985
     contributors: 38
-    last_activity: Last commit (Dec 17, 2026)
+    last_activity: Last commit (Dec 18, 2026)
     archived: false
-    updated_at: '2026-12-16T21:04:30Z'
+    updated_at: '2026-12-18T15:57:06Z'
     language: Rust
 - name: pirate-bootcamp
   repo: solana-developers/pirate-bootcamp
@@ -967,11 +967,11 @@ repositories:
   category: Payments
   stars: 98
   stats:
-    stars: 103
+    stars: 102
     contributors: 5
     last_activity: v2.0.0 (Aug 18, 2023)
     archived: true
-    updated_at: '2026-12-10T04:49:31Z'
+    updated_at: '2026-12-18T08:02:12Z'
     language: TypeScript
 - name: solana-payment-processor
   repo: solpayments/solana-payment-processor
@@ -1461,11 +1461,11 @@ repositories:
   category: DeFi
   stars: 73
   stats:
-    stars: 64
+    stars: 63
     contributors: 1
     last_activity: Last commit (Jun 13, 2024)
     archived: false
-    updated_at: '2026-10-13T21:12:06Z'
+    updated_at: '2026-12-18T16:57:35Z'
     language: Rust
 - name: pumpfun-sdk
   repo: 0xfnzero/pumpfun-sdk
@@ -1865,11 +1865,11 @@ repositories:
   category: SDKs & Tooling
   stars: 238
   stats:
-    stars: 105
+    stars: 106
     contributors: 1
     last_activity: Last commit (Apr 21, 2026)
     archived: false
-    updated_at: '2026-11-11T17:51:24Z'
+    updated_at: '2026-12-18T15:22:27Z'
     language: Rust
 - name: solana-poker-casino-game
   repo: 0xRustPro/solana-poker-casino-game
@@ -1917,11 +1917,11 @@ repositories:
   category: SDKs & Tooling
   stars: 321
   stats:
-    stars: 105
+    stars: 106
     contributors: 1
     last_activity: Last commit (Apr 21, 2026)
     archived: false
-    updated_at: '2026-11-11T17:51:24Z'
+    updated_at: '2026-12-18T15:22:27Z'
     language: Rust
 - name: solana-mobile-seeker-genesis-holders
   repo: beeman/solana-mobile-seeker-genesis-holders
@@ -2337,11 +2337,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3570
+    stars: 3586
     contributors: 1
     last_activity: Last commit (Dec 17, 2026)
     archived: false
-    updated_at: '2026-12-18T03:07:54Z'
+    updated_at: '2026-12-18T17:11:53Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list
@@ -2794,7 +2794,7 @@ repositories:
   stats:
     stars: 23
     contributors: 4
-    last_activity: Last commit (Dec 15, 2026)
+    last_activity: Last commit (Dec 18, 2026)
     archived: false
     updated_at: '2026-12-11T22:10:45Z'
     language: TypeScript
@@ -2882,11 +2882,11 @@ repositories:
   category: NFTs & Programs
   stars: 97
   stats:
-    stars: 96
+    stars: 99
     contributors: 1
     last_activity: v2.9 (Dec 17, 2026)
     archived: false
-    updated_at: '2026-12-17T20:30:39Z'
+    updated_at: '2026-12-18T07:48:30Z'
     language: null
 search_queries:
 - solana framework language:rust stars:>50
