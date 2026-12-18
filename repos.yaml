@@ -29,7 +29,7 @@ repositories:
   stats:
     stars: 269
     contributors: 193
-    last_activity: program-log@v1.2.1 (Dec 16, 2026)
+    last_activity: address@v2.10.0 (Dec 17, 2026)
     archived: false
     updated_at: '2026-12-15T06:54:51Z'
     language: Rust
@@ -66,7 +66,7 @@ repositories:
     contributors: 116
     last_activity: '@solana/wallet-adapter-example@0.18.44 (Oct 06, 2026)'
     archived: false
-    updated_at: '2026-12-17T03:09:50Z'
+    updated_at: '2026-12-17T23:11:36Z'
     language: TypeScript
 - name: Solana Program Library (legacy)
   repo: solana-labs/solana-program-library
@@ -468,11 +468,11 @@ repositories:
   category: SDKs & Tooling
   stars: 289
   stats:
-    stars: 129
+    stars: 130
     contributors: 1
     last_activity: Last commit (Dec 21, 2025)
     archived: false
-    updated_at: '2026-12-14T13:23:47Z'
+    updated_at: '2026-12-17T21:24:31Z'
     language: TypeScript
 - name: anchorpy
   repo: kevinheavey/anchorpy
@@ -2096,11 +2096,11 @@ repositories:
   category: SDKs & Tooling
   stars: 352
   stats:
-    stars: 129
+    stars: 130
     contributors: 1
     last_activity: Last commit (Dec 21, 2025)
     archived: false
-    updated_at: '2026-12-14T13:23:47Z'
+    updated_at: '2026-12-17T21:24:31Z'
     language: TypeScript
 - name: prediction-market-smart-contract-solana-evm
   repo: L9T-Development/prediction-market-smart-contract-solana-evm
@@ -2337,11 +2337,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3562
+    stars: 3570
     contributors: 1
     last_activity: Last commit (Dec 17, 2026)
     archived: false
-    updated_at: '2026-12-17T17:18:52Z'
+    updated_at: '2026-12-18T03:07:54Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list
@@ -2882,11 +2882,11 @@ repositories:
   category: NFTs & Programs
   stars: 97
   stats:
-    stars: 97
+    stars: 96
     contributors: 1
     last_activity: v2.9 (Dec 17, 2026)
     archived: false
-    updated_at: '2026-12-17T15:42:23Z'
+    updated_at: '2026-12-17T20:30:39Z'
     language: null
 search_queries:
 - solana framework language:rust stars:>50
