@@ -9,18 +9,18 @@ repositories:
     contributors: 351
     last_activity: v1.18.26 (Oct 12, 2024)
     archived: true
-    updated_at: '2026-12-18T20:33:08Z'
+    updated_at: '2026-12-19T13:57:11Z'
     language: Rust
 - name: Agave (validator)
   repo: anza-xyz/agave
   description: Current Solana validator implementation maintained by Anza
   category: Infrastructure
   stats:
-    stars: 2024
+    stars: 2023
     contributors: 358
     last_activity: v4.5.0 (Dec 08, 2026)
     archived: false
-    updated_at: '2026-12-19T02:59:14Z'
+    updated_at: '2026-12-19T13:31:10Z'
     language: Rust
 - name: Solana SDK (Rust)
   repo: anza-xyz/solana-sdk
@@ -39,11 +39,11 @@ repositories:
     CLI)
   category: SDKs & Tooling
   stats:
-    stars: 5176
+    stars: 5175
     contributors: 392
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-12-17T05:42:05Z'
+    updated_at: '2026-12-19T13:19:42Z'
     language: Rust
 - name: Solana Web3.js (v1.x)
   repo: solana-foundation/solana-web3.js
@@ -62,11 +62,11 @@ repositories:
   description: Modular TypeScript wallet adapters and UI components
   category: Wallets & Mobile
   stats:
-    stars: 2035
+    stars: 2036
     contributors: 116
     last_activity: '@solana/wallet-adapter-example@0.18.44 (Oct 06, 2026)'
     archived: false
-    updated_at: '2026-12-17T23:11:36Z'
+    updated_at: '2026-12-19T06:23:50Z'
     language: TypeScript
 - name: Solana Program Library (legacy)
   repo: solana-labs/solana-program-library
@@ -118,11 +118,11 @@ repositories:
   description: Jupiter V6 Swap API binaries and releases
   category: DeFi
   stats:
-    stars: 267
+    stars: 268
     contributors: 3
     last_activity: v7.1.6 (Dec 07, 2026)
     archived: false
-    updated_at: '2026-11-29T02:52:00Z'
+    updated_at: '2026-12-19T11:15:00Z'
     language: Dockerfile
 - name: Solana Mobile Stack SDK
   repo: solana-mobile/solana-mobile-stack-sdk
@@ -174,11 +174,11 @@ repositories:
   category: SDKs & Tooling
   stars: 4533
   stats:
-    stars: 5176
+    stars: 5175
     contributors: 392
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-12-17T05:42:05Z'
+    updated_at: '2026-12-19T13:19:42Z'
     language: Rust
 - name: carbon
   repo: sevenlabs-hq/carbon
@@ -186,11 +186,11 @@ repositories:
   category: DeFi
   stars: 426
   stats:
-    stars: 651
+    stars: 652
     contributors: 46
     last_activity: v3.0.0 (Dec 02, 2026)
     archived: false
-    updated_at: '2026-12-16T01:53:51Z'
+    updated_at: '2026-12-19T06:22:31Z'
     language: Rust
 - name: trident
   repo: Ackee-Blockchain/trident
@@ -224,11 +224,11 @@ repositories:
   category: SDKs & Tooling
   stars: 233
   stats:
-    stars: 263
+    stars: 264
     contributors: 7
     last_activity: 2.1.0 (Oct 23, 2024)
     archived: false
-    updated_at: '2026-12-17T05:42:03Z'
+    updated_at: '2026-12-19T06:21:26Z'
     language: Rust
 - name: nautilus
   repo: nautilus-project/nautilus
@@ -288,11 +288,11 @@ repositories:
   category: SDKs & Tooling
   stars: 511
   stats:
-    stars: 706
+    stars: 707
     contributors: 188
     last_activity: v8.7.0 (Dec 18, 2026)
     archived: false
-    updated_at: '2026-12-19T00:20:08Z'
+    updated_at: '2026-12-19T06:20:23Z'
     language: TypeScript
 - name: js
   repo: metaplex-foundation/js
@@ -528,11 +528,11 @@ repositories:
   category: NFTs & Programs
   stars: 634
   stats:
-    stars: 645
+    stars: 646
     contributors: 64
     last_activity: Last commit (Oct 26, 2026)
     archived: false
-    updated_at: '2026-12-14T08:39:36Z'
+    updated_at: '2026-12-19T06:19:42Z'
     language: Rust
 - name: treat-toolbox
   repo: theskeletoncrew/treat-toolbox
@@ -589,11 +589,11 @@ repositories:
   category: NFTs & Programs
   stars: 109
   stats:
-    stars: 120
+    stars: 121
     contributors: 21
     last_activity: v0.6.8 (Feb 22, 2023)
     archived: false
-    updated_at: '2026-12-02T09:24:13Z'
+    updated_at: '2026-12-19T06:21:29Z'
     language: Rust
 - name: solana-anchor-react-minimal-example
   repo: 256hax/solana-anchor-react-minimal-example
@@ -853,11 +853,11 @@ repositories:
   category: SDKs & Tooling
   stars: 816
   stats:
-    stars: 985
+    stars: 986
     contributors: 38
-    last_activity: Last commit (Dec 18, 2026)
+    last_activity: Last commit (Dec 19, 2026)
     archived: false
-    updated_at: '2026-12-18T15:57:06Z'
+    updated_at: '2026-12-19T08:49:40Z'
     language: Rust
 - name: pirate-bootcamp
   repo: solana-developers/pirate-bootcamp
@@ -1448,11 +1448,11 @@ repositories:
   category: DeFi
   stars: 77
   stats:
-    stars: 193
+    stars: 194
     contributors: 13
     last_activity: v8.0.0 (Dec 13, 2026)
     archived: false
-    updated_at: '2026-12-16T17:28:34Z'
+    updated_at: '2026-12-19T10:18:03Z'
     language: Rust
 - name: solana-txn
   repo: JoshuaSum/solana-txn
@@ -2196,11 +2196,11 @@ repositories:
   category: DeFi
   stars: 167
   stats:
-    stars: 341
+    stars: 342
     contributors: 12
     last_activity: v1.0.10 (Nov 11, 2026)
     archived: false
-    updated_at: '2026-12-15T03:42:36Z'
+    updated_at: '2026-12-19T10:26:26Z'
     language: TypeScript
 - name: Ros-X402-Node
   repo: homebrewroboticsclub/Ros-X402-Node
@@ -2228,11 +2228,11 @@ repositories:
   category: SDKs & Tooling
   stars: 5058
   stats:
-    stars: 5176
+    stars: 5175
     contributors: 392
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-12-17T05:42:05Z'
+    updated_at: '2026-12-19T13:19:42Z'
     language: Rust
 - name: mobile_app
   repo: anonmesh/mobile_app
@@ -2337,11 +2337,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3595
+    stars: 3618
     contributors: 1
     last_activity: Last commit (Dec 17, 2026)
     archived: false
-    updated_at: '2026-12-19T03:14:30Z'
+    updated_at: '2026-12-19T15:43:15Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list
@@ -2454,11 +2454,11 @@ repositories:
   category: DeFi
   stars: 7
   stats:
-    stars: 17
+    stars: 18
     contributors: 2
     last_activity: Last commit (Sep 19, 2026)
     archived: false
-    updated_at: '2026-11-12T03:16:53Z'
+    updated_at: '2026-12-19T06:24:00Z'
     language: TypeScript
 - name: ika
   repo: dwallet-labs/ika
@@ -2667,11 +2667,11 @@ repositories:
   category: DeFi
   stars: 70
   stats:
-    stars: 82
+    stars: 83
     contributors: 2
     last_activity: Last commit (Oct 25, 2026)
     archived: false
-    updated_at: '2026-12-16T14:09:49Z'
+    updated_at: '2026-12-19T04:55:25Z'
     language: JavaScript
 - name: solana-sniper-bot
   repo: wcoxptzhhdbo/solana-sniper-bot
@@ -2882,11 +2882,11 @@ repositories:
   category: NFTs & Programs
   stars: 97
   stats:
-    stars: 99
+    stars: 100
     contributors: 1
     last_activity: v2.9 (Dec 17, 2026)
     archived: false
-    updated_at: '2026-12-18T07:48:30Z'
+    updated_at: '2026-12-19T09:14:49Z'
     language: null
 search_queries:
 - solana framework language:rust stars:>50
