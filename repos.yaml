@@ -5,22 +5,22 @@ repositories:
     transitioned to Agave
   category: Infrastructure
   stats:
-    stars: 14973
+    stars: 14972
     contributors: 351
     last_activity: v1.18.26 (Oct 12, 2024)
     archived: true
-    updated_at: '2026-12-18T08:01:53Z'
+    updated_at: '2026-12-18T20:33:08Z'
     language: Rust
 - name: Agave (validator)
   repo: anza-xyz/agave
   description: Current Solana validator implementation maintained by Anza
   category: Infrastructure
   stats:
-    stars: 2023
+    stars: 2024
     contributors: 358
     last_activity: v4.5.0 (Dec 08, 2026)
     archived: false
-    updated_at: '2026-12-18T16:32:05Z'
+    updated_at: '2026-12-19T02:59:14Z'
     language: Rust
 - name: Solana SDK (Rust)
   repo: anza-xyz/solana-sdk
@@ -288,11 +288,11 @@ repositories:
   category: SDKs & Tooling
   stars: 511
   stats:
-    stars: 705
-    contributors: 187
-    last_activity: v8.6.0 (Oct 28, 2026)
+    stars: 706
+    contributors: 188
+    last_activity: v8.7.0 (Dec 18, 2026)
     archived: false
-    updated_at: '2026-12-17T15:01:00Z'
+    updated_at: '2026-12-19T00:20:08Z'
     language: TypeScript
 - name: js
   repo: metaplex-foundation/js
@@ -372,11 +372,11 @@ repositories:
   category: SDKs & Tooling
   stars: 1247
   stats:
-    stars: 1440
+    stars: 1439
     contributors: 74
     last_activity: Last commit (Dec 16, 2026)
     archived: false
-    updated_at: '2026-12-17T06:24:54Z'
+    updated_at: '2026-12-19T01:52:05Z'
     language: Rust
 - name: Solana_Dice_SmartContract
   repo: kinexbt/Solana_Dice_SmartContract
@@ -2337,11 +2337,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3586
+    stars: 3595
     contributors: 1
     last_activity: Last commit (Dec 17, 2026)
     archived: false
-    updated_at: '2026-12-18T17:11:53Z'
+    updated_at: '2026-12-19T03:14:30Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list
@@ -2361,11 +2361,11 @@ repositories:
   category: SDKs & Tooling
   stars: 1416
   stats:
-    stars: 1440
+    stars: 1439
     contributors: 74
     last_activity: Last commit (Dec 16, 2026)
     archived: false
-    updated_at: '2026-12-17T06:24:54Z'
+    updated_at: '2026-12-19T01:52:05Z'
     language: Rust
 - name: coinflip-casino
   repo: xxniiinxx/coinflip-casino
