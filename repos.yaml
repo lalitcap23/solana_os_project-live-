@@ -16,11 +16,11 @@ repositories:
   description: Current Solana validator implementation maintained by Anza
   category: Infrastructure
   stats:
-    stars: 2023
+    stars: 2024
     contributors: 358
     last_activity: v4.5.0 (Dec 08, 2026)
     archived: false
-    updated_at: '2026-12-19T13:31:10Z'
+    updated_at: '2026-12-19T19:06:10Z'
     language: Rust
 - name: Solana SDK (Rust)
   repo: anza-xyz/solana-sdk
@@ -468,11 +468,11 @@ repositories:
   category: SDKs & Tooling
   stars: 289
   stats:
-    stars: 130
+    stars: 131
     contributors: 1
     last_activity: Last commit (Dec 21, 2025)
     archived: false
-    updated_at: '2026-12-17T21:24:31Z'
+    updated_at: '2026-12-19T21:47:43Z'
     language: TypeScript
 - name: anchorpy
   repo: kevinheavey/anchorpy
@@ -1475,11 +1475,11 @@ repositories:
   category: SDKs & Tooling
   stars: 65
   stats:
-    stars: 84
+    stars: 83
     contributors: 2
     last_activity: Last commit (Oct 24, 2026)
     archived: false
-    updated_at: '2026-12-08T22:41:55Z'
+    updated_at: '2026-12-20T01:18:08Z'
     language: Rust
 - name: solana-pay-minimal-example
   repo: 256hax/solana-pay-minimal-example
@@ -2096,11 +2096,11 @@ repositories:
   category: SDKs & Tooling
   stars: 352
   stats:
-    stars: 130
+    stars: 131
     contributors: 1
     last_activity: Last commit (Dec 21, 2025)
     archived: false
-    updated_at: '2026-12-17T21:24:31Z'
+    updated_at: '2026-12-19T21:47:43Z'
     language: TypeScript
 - name: prediction-market-smart-contract-solana-evm
   repo: L9T-Development/prediction-market-smart-contract-solana-evm
@@ -2337,11 +2337,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3618
+    stars: 3624
     contributors: 1
     last_activity: Last commit (Dec 17, 2026)
     archived: false
-    updated_at: '2026-12-19T15:43:15Z'
+    updated_at: '2026-12-20T00:01:43Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list
@@ -2882,11 +2882,11 @@ repositories:
   category: NFTs & Programs
   stars: 97
   stats:
-    stars: 100
+    stars: 98
     contributors: 1
     last_activity: v2.9 (Dec 17, 2026)
     archived: false
-    updated_at: '2026-12-19T09:14:49Z'
+    updated_at: '2026-12-19T22:39:29Z'
     language: null
 search_queries:
 - solana framework language:rust stars:>50
