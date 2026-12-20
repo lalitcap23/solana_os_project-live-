@@ -5,11 +5,11 @@ repositories:
     transitioned to Agave
   category: Infrastructure
   stats:
-    stars: 14972
+    stars: 14973
     contributors: 351
     last_activity: v1.18.26 (Oct 12, 2024)
     archived: true
-    updated_at: '2026-12-19T13:57:11Z'
+    updated_at: '2026-12-20T14:34:32Z'
     language: Rust
 - name: Agave (validator)
   repo: anza-xyz/agave
@@ -17,7 +17,7 @@ repositories:
   category: Infrastructure
   stats:
     stars: 2024
-    contributors: 358
+    contributors: 359
     last_activity: v4.5.0 (Dec 08, 2026)
     archived: false
     updated_at: '2026-12-19T19:06:10Z'
@@ -2337,11 +2337,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3624
+    stars: 3641
     contributors: 1
     last_activity: Last commit (Dec 17, 2026)
     archived: false
-    updated_at: '2026-12-20T00:01:43Z'
+    updated_at: '2026-12-20T16:07:59Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list

@@ -38,7 +38,7 @@ Last updated: 2026-12-20
 | Project | Description | Repo | Stars | Contributors | Last Activity | Category |
 |---|---|---|---|---|---|---|
 | Solana (archived; moved to Agave) | Web-scale blockchain reference implementation; now archived with development transitioned to Agave | https://github.com/solana-labs/solana | 15.0k | 351 | Archived; v1.18.26 (Oct 12, 2024) | Infrastructure |
-| Agave (validator) | Current Solana validator implementation maintained by Anza | https://github.com/anza-xyz/agave | 2.0k | 358 | v4.5.0 (Dec 08, 2026) | Infrastructure |
+| Agave (validator) | Current Solana validator implementation maintained by Anza | https://github.com/anza-xyz/agave | 2.0k | 359 | v4.5.0 (Dec 08, 2026) | Infrastructure |
 | amman | A modern mandatory toolbelt to help test solana SDK libraries and apps on a locally running validator. | https://github.com/metaplex-foundation/amman | 81 | 8 | Last commit (Dec 16, 2026) | Infrastructure |
 | Solana SDK (Rust) | Rust SDK used by on-chain program developers and the Agave validator | https://github.com/anza-xyz/solana-sdk | 269 | 193 | instruction-view@v3.1.0 (Dec 18, 2026) | SDKs & Tooling |
 | Anchor | Framework for building Solana programs (Rust eDSL, IDL, TS client, CLI) | https://github.com/coral-xyz/anchor | 5.2k | 392 | v1.2.2 (Oct 28, 2026) | SDKs & Tooling |
