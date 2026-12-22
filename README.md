@@ -20,7 +20,7 @@ Notes
 - Counts change frequently; treat numbers as snapshots. For auto-updates, consider adding a GitHub Actions workflow to refresh this table daily or weekly.
 - Focus areas: core infrastructure, SDKs, tooling, wallets, payments, NFTs, DeFi, and oracles.
 
-Last updated: 2026-12-21
+Last updated: 2026-12-22
 
 ## Directory
 
@@ -142,10 +142,10 @@ Last updated: 2026-12-21
 | program | `solana-qsim` is a quantum circuit simulator that runs inside a Solana program. A program can re-run a small circuit itself, exactly, and score a quantum computer's measured counts against it. Combined with an on-chain receipt of the QPU job, a forged or tampered result is rejected on-chain. | https://github.com/Nexq-Pro/program | 257 | 1 | Last commit (Nov 12, 2026) | SDKs & Tooling |
 | piprail | x402 (HTTP 402 Payment Required) SDK + MCP server: let any API charge for itself and any AI agent pay for itself, USDC & stablecoins across EVM, Solana & 8 more chain families, in a couple of lines. Backendless, no fee, self-custodial, paid straight to your wallet. TypeScript, MIT. | https://github.com/piprail/piprail | 10 | 2 | sdk-v3.3.0 (Sep 10, 2026) | SDKs & Tooling |
 | program | `solana-qsim` is a quantum circuit simulator that runs inside a Solana program. A program can re-run a small circuit itself, exactly, and score a quantum computer's measured counts against it. Combined with an on-chain receipt of the QPU job, a forged or tampered result is rejected on-chain. | https://github.com/MorseLaunch/program | 257 | 1 | Last commit (Nov 12, 2026) | SDKs & Tooling |
-| bitcode | Solana tokens encrypted to Bitcoin keys. Bitcoin-signed issuance, ElGamal-on-secp256k1 balances, BTC-quoted pairs and Bitcoin-anchored records. Rust core, Anchor program, TypeScript SDK. | https://github.com/sumjainceo/bitcode | 124 | 1 | Last commit (Dec 14, 2026) | SDKs & Tooling |
+| bitcode | Solana tokens encrypted to Bitcoin keys. Bitcoin-signed issuance, ElGamal-on-secp256k1 balances, BTC-quoted pairs and Bitcoin-anchored records. Rust core, Anchor program, TypeScript SDK. | https://github.com/sumjainceo/bitcode | 108 | 1 | Last commit (Dec 14, 2026) | SDKs & Tooling |
 | Wallet Adapter | Modular TypeScript wallet adapters and UI components | https://github.com/anza-xyz/wallet-adapter | 2.0k | 116 | @solana/wallet-adapter-example@0.18.44 (Oct 06, 2026) | Wallets & Mobile |
 | Solana Mobile Stack SDK | Android SDKs: Mobile Wallet Adapter, Seed Vault | https://github.com/solana-mobile/solana-mobile-stack-sdk | 750 | 2 | Archived; Last commit (Jun 23, 2022) | Wallets & Mobile |
-| Mobile Wallet Adapter | Protocol for connecting apps to mobile wallets | https://github.com/solana-mobile/mobile-wallet-adapter | 328 | 23 | @solana-mobile/wallet-standard-mobile@0.7.2 (Dec 11, 2026) | Wallets & Mobile |
+| Mobile Wallet Adapter | Protocol for connecting apps to mobile wallets | https://github.com/solana-mobile/mobile-wallet-adapter | 329 | 23 | @solana-mobile/wallet-standard-mobile@0.7.2 (Dec 11, 2026) | Wallets & Mobile |
 | Seed Vault SDK | Secure key custody API/service for Android | https://github.com/solana-mobile/seed-vault-sdk | 99 | 10 | @solana-mobile/seed-vault-lib@0.4.2 (Dec 14, 2026) | Wallets & Mobile |
 | Bonkfun-Bundler-Bonk.fun-Bundler | bonkfun bundler / bonk.fun bundler Letsbonk / Letsbonkfun bundler / Pump.fun bundler / pumpfun bundler / pumpdotfun bundler / bagsfm bundler/ bags.fm bundler trading bot. Multi-wallet bundler for Solana token launches. Uses Jito and Raydium SDK v2 for atomic one-block execution. | https://github.com/Tru3Bliss/Bonkfun-Bundler-Bonk.fun-Bundler | — | — | Active | Wallets & Mobile |
 | espresso-cash-public | Dart and Flutter apps and libraries maintained by Espresso Cash team for Solana. | https://github.com/espresso-cash/espresso-cash-public | — | — | Active | Wallets & Mobile |
@@ -173,7 +173,7 @@ Last updated: 2026-12-21
 | Drainer-Tool-Solana | Solana Drainer Tool — Automated SOL and SPL token drainer for Solana wallets with real-time balance monitoring, multi-wallet sweeping, Phantom/Backpack/Solflare compatibility, and stealth transaction routing | https://github.com/Torquatoatkins/Drainer-Tool-Solana | — | — | Active | Wallets & Mobile |
 | agenti | MCP server and TypeScript SDK that give AI agents crypto wallets and x402 payments. Pay APIs, check balances, receive USDC, read market data and trade on Solana. Works with Claude, Cursor, Windsurf and any MCP client. EVM and Solana. | https://github.com/nirholas/agenti | 87 | 3 | v0.1.0 (Nov 11, 2026) | Wallets & Mobile |
 | Solana Program Library (legacy) | Historic collection of core on-chain programs; archived and migrated to new org | https://github.com/solana-labs/solana-program-library | 4.2k | 233 | Archived; stake-pool-v2.0.1 (Nov 20, 2024) | Programs (SPL) |
-| SPL Libraries (new org) | Helper libraries/building blocks for on-chain programs | https://github.com/solana-program/libraries | 16 | 27 | tlv-account-resolution@v0.11.4 (Sep 17, 2026) | Programs (SPL) |
+| SPL Libraries (new org) | Helper libraries/building blocks for on-chain programs | https://github.com/solana-program/libraries | 16 | 27 | list-view@v0.1.2 (Dec 21, 2026) | Programs (SPL) |
 | Metaplex Token Metadata | Core NFT/fungible token metadata program & SDKs | https://github.com/metaplex-foundation/mpl-token-metadata | 256 | 36 | js@v4.0.0 (Nov 10, 2026) | NFTs & Programs |
 | js | A JavaScript SDK for interacting with Metaplex's programs | https://github.com/metaplex-foundation/js | 376 | 39 | Archived; @metaplex-foundation/js-plugin-nft-storage@0.20.0 (Nov 09, 2023) | NFTs & Programs |
 | gill | Solana JavaScript/TypeScript SDK - client library for interacting with the Solana blockchain | https://github.com/DecalLabs/gill | 414 | 26 | Last commit (Dec 11, 2026) | NFTs & Programs |
@@ -204,7 +204,7 @@ Last updated: 2026-12-21
 | solanaArtGuard-AI-nft-marketplace | AI-driven NFT validation system designed to verify the authenticity and originality of artworks minted on the Solana blockchain. | https://github.com/machenxi/solanaArtGuard-AI-nft-marketplace | — | — | Active | NFTs & Programs |
 | solana-programs-list | Collection of solana programs to learn | https://github.com/aarjn/solana-programs-list | 96 | 8 | Last commit (Sep 09, 2026) | NFTs & Programs |
 | Solgrid.Jupiter | .NET client for the Jupiter DeFi API on Solana: swap quotes and execution, token prices, token metadata, portfolio positions | https://github.com/Lak1Lay/Solgrid.Jupiter | 43 | 2 | v0.2.0 (Sep 08, 2026) | NFTs & Programs |
-| Solana-Geyser-gRPC-Stream-Client | High-performance Solana Yellowstone gRPC client streaming real-time account and slot updates | https://github.com/Talonalrescue/Solana-Geyser-gRPC-Stream-Client | 98 | 1 | v2.9 (Dec 17, 2026) | NFTs & Programs |
+| Solana-Geyser-gRPC-Stream-Client | High-performance Solana Yellowstone gRPC client streaming real-time account and slot updates | https://github.com/Talonalrescue/Solana-Geyser-gRPC-Stream-Client | 65 | 1 | v2.9 (Dec 17, 2026) | NFTs & Programs |
 | Candy Machine (Core) | Metaplex Core Candy Machine (Core assets) | https://github.com/metaplex-foundation/mpl-core-candy-machine | 40 | 7 | release/candy-guard@0.2.3 (May 27, 2026) | NFTs & Minting |
 | solana-payments-app | Solana Pay for Commerce Platforms | https://github.com/solana-labs/solana-payments-app | 102 | 5 | Archived; v2.0.0 (Aug 18, 2023) | Payments |
 | solana-payment-processor | Solana payment processor for e-commerce applications | https://github.com/solpayments/solana-payment-processor | 22 | 2 | Last commit (Jul 13, 2021) | Payments |

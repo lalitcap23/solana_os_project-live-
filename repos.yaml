@@ -39,11 +39,11 @@ repositories:
     CLI)
   category: SDKs & Tooling
   stats:
-    stars: 5175
+    stars: 5176
     contributors: 392
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-12-19T13:19:42Z'
+    updated_at: '2026-12-22T01:58:13Z'
     language: Rust
 - name: Solana Web3.js (v1.x)
   repo: solana-foundation/solana-web3.js
@@ -51,22 +51,22 @@ repositories:
     as @solana/kit)
   category: SDKs & Tooling
   stats:
-    stars: 2780
+    stars: 2781
     contributors: 135
     last_activity: v3.2.1 (Nov 10, 2026)
     archived: false
-    updated_at: '2026-12-21T10:28:58Z'
+    updated_at: '2026-12-22T03:19:20Z'
     language: TypeScript
 - name: Wallet Adapter
   repo: anza-xyz/wallet-adapter
   description: Modular TypeScript wallet adapters and UI components
   category: Wallets & Mobile
   stats:
-    stars: 2035
+    stars: 2036
     contributors: 116
     last_activity: '@solana/wallet-adapter-example@0.18.44 (Oct 06, 2026)'
     archived: false
-    updated_at: '2026-12-21T01:35:58Z'
+    updated_at: '2026-12-21T22:38:00Z'
     language: TypeScript
 - name: Solana Program Library (legacy)
   repo: solana-labs/solana-program-library
@@ -87,7 +87,7 @@ repositories:
   stats:
     stars: 16
     contributors: 27
-    last_activity: tlv-account-resolution@v0.11.4 (Sep 17, 2026)
+    last_activity: list-view@v0.1.2 (Dec 21, 2026)
     archived: false
     updated_at: '2026-11-02T16:26:05Z'
     language: Rust
@@ -140,11 +140,11 @@ repositories:
   description: Protocol for connecting apps to mobile wallets
   category: Wallets & Mobile
   stats:
-    stars: 328
+    stars: 329
     contributors: 23
     last_activity: '@solana-mobile/wallet-standard-mobile@0.7.2 (Dec 11, 2026)'
     archived: false
-    updated_at: '2026-11-30T12:08:18Z'
+    updated_at: '2026-12-21T22:39:45Z'
     language: TypeScript
 - name: Seed Vault SDK
   repo: solana-mobile/seed-vault-sdk
@@ -174,11 +174,11 @@ repositories:
   category: SDKs & Tooling
   stars: 4533
   stats:
-    stars: 5175
+    stars: 5176
     contributors: 392
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-12-19T13:19:42Z'
+    updated_at: '2026-12-22T01:58:13Z'
     language: Rust
 - name: carbon
   repo: sevenlabs-hq/carbon
@@ -2228,11 +2228,11 @@ repositories:
   category: SDKs & Tooling
   stars: 5058
   stats:
-    stars: 5175
+    stars: 5176
     contributors: 392
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-12-19T13:19:42Z'
+    updated_at: '2026-12-22T01:58:13Z'
     language: Rust
 - name: mobile_app
   repo: anonmesh/mobile_app
@@ -2337,11 +2337,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3664
+    stars: 3666
     contributors: 1
     last_activity: Last commit (Dec 17, 2026)
     archived: false
-    updated_at: '2026-12-21T19:51:36Z'
+    updated_at: '2026-12-22T03:20:39Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list
@@ -2869,11 +2869,11 @@ repositories:
   category: SDKs & Tooling
   stars: 122
   stats:
-    stars: 124
+    stars: 108
     contributors: 1
     last_activity: Last commit (Dec 14, 2026)
     archived: false
-    updated_at: '2026-12-21T05:20:23Z'
+    updated_at: '2026-12-22T00:09:12Z'
     language: Rust
 - name: Solana-Geyser-gRPC-Stream-Client
   repo: Talonalrescue/Solana-Geyser-gRPC-Stream-Client
@@ -2882,11 +2882,11 @@ repositories:
   category: NFTs & Programs
   stars: 97
   stats:
-    stars: 98
+    stars: 65
     contributors: 1
     last_activity: v2.9 (Dec 17, 2026)
     archived: false
-    updated_at: '2026-12-19T22:39:29Z'
+    updated_at: '2026-12-22T00:28:10Z'
     language: null
 search_queries:
 - solana framework language:rust stars:>50
