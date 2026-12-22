@@ -289,7 +289,7 @@ repositories:
   stars: 511
   stats:
     stars: 707
-    contributors: 188
+    contributors: 189
     last_activity: v8.7.0 (Dec 18, 2026)
     archived: false
     updated_at: '2026-12-19T06:20:23Z'
@@ -374,7 +374,7 @@ repositories:
   stats:
     stars: 1439
     contributors: 74
-    last_activity: Last commit (Dec 21, 2026)
+    last_activity: Last commit (Dec 22, 2026)
     archived: false
     updated_at: '2026-12-19T01:52:05Z'
     language: Rust
@@ -455,11 +455,11 @@ repositories:
   category: SDKs & Tooling
   stars: 293
   stats:
-    stars: 604
+    stars: 602
     contributors: 2
     last_activity: Last commit (Dec 06, 2025)
     archived: false
-    updated_at: '2026-12-16T11:11:26Z'
+    updated_at: '2026-12-22T17:48:24Z'
     language: null
 - name: Pumpfun-solana-smart-contract
   repo: cutupdev/Pumpfun-solana-smart-contract
@@ -855,7 +855,7 @@ repositories:
   stats:
     stars: 986
     contributors: 38
-    last_activity: Last commit (Dec 21, 2026)
+    last_activity: Last commit (Dec 22, 2026)
     archived: false
     updated_at: '2026-12-19T08:49:40Z'
     language: Rust
@@ -943,11 +943,11 @@ repositories:
   category: DeFi
   stars: 125
   stats:
-    stars: 371
+    stars: 372
     contributors: 15
     last_activity: v12.0.1 (Dec 08, 2026)
     archived: false
-    updated_at: '2026-12-16T17:09:44Z'
+    updated_at: '2026-12-22T11:47:18Z'
     language: Rust
 - name: radar
   repo: Auditware/radar
@@ -2337,11 +2337,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3666
+    stars: 3687
     contributors: 1
     last_activity: Last commit (Dec 17, 2026)
     archived: false
-    updated_at: '2026-12-22T03:20:39Z'
+    updated_at: '2026-12-22T18:20:12Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list
@@ -2363,7 +2363,7 @@ repositories:
   stats:
     stars: 1439
     contributors: 74
-    last_activity: Last commit (Dec 21, 2026)
+    last_activity: Last commit (Dec 22, 2026)
     archived: false
     updated_at: '2026-12-19T01:52:05Z'
     language: Rust
@@ -2454,11 +2454,11 @@ repositories:
   category: DeFi
   stars: 7
   stats:
-    stars: 18
+    stars: 19
     contributors: 2
     last_activity: Last commit (Sep 19, 2026)
     archived: false
-    updated_at: '2026-12-19T06:24:00Z'
+    updated_at: '2026-12-22T06:52:19Z'
     language: TypeScript
 - name: ika
   repo: dwallet-labs/ika
