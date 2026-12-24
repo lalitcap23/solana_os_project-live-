@@ -39,11 +39,11 @@ repositories:
     CLI)
   category: SDKs & Tooling
   stats:
-    stars: 5177
-    contributors: 392
+    stars: 5178
+    contributors: 391
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-12-23T22:41:49Z'
+    updated_at: '2026-12-24T11:06:48Z'
     language: Rust
 - name: Solana Web3.js (v1.x)
   repo: solana-foundation/solana-web3.js
@@ -174,11 +174,11 @@ repositories:
   category: SDKs & Tooling
   stars: 4533
   stats:
-    stars: 5177
-    contributors: 392
+    stars: 5178
+    contributors: 391
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-12-23T22:41:49Z'
+    updated_at: '2026-12-24T11:06:48Z'
     language: Rust
 - name: carbon
   repo: sevenlabs-hq/carbon
@@ -468,11 +468,11 @@ repositories:
   category: SDKs & Tooling
   stars: 289
   stats:
-    stars: 131
+    stars: 132
     contributors: 1
     last_activity: Last commit (Dec 23, 2026)
     archived: false
-    updated_at: '2026-12-19T21:47:43Z'
+    updated_at: '2026-12-24T13:43:37Z'
     language: TypeScript
 - name: anchorpy
   repo: kevinheavey/anchorpy
@@ -855,7 +855,7 @@ repositories:
   stats:
     stars: 986
     contributors: 38
-    last_activity: Last commit (Dec 23, 2026)
+    last_activity: Last commit (Dec 24, 2026)
     archived: false
     updated_at: '2026-12-19T08:49:40Z'
     language: Rust
@@ -943,11 +943,11 @@ repositories:
   category: DeFi
   stars: 125
   stats:
-    stars: 372
+    stars: 373
     contributors: 15
     last_activity: v12.0.1 (Dec 08, 2026)
     archived: false
-    updated_at: '2026-12-22T11:47:18Z'
+    updated_at: '2026-12-24T17:08:02Z'
     language: Rust
 - name: radar
   repo: Auditware/radar
@@ -2096,11 +2096,11 @@ repositories:
   category: SDKs & Tooling
   stars: 352
   stats:
-    stars: 131
+    stars: 132
     contributors: 1
     last_activity: Last commit (Dec 23, 2026)
     archived: false
-    updated_at: '2026-12-19T21:47:43Z'
+    updated_at: '2026-12-24T13:43:37Z'
     language: TypeScript
 - name: prediction-market-smart-contract-solana-evm
   repo: L9T-Development/prediction-market-smart-contract-solana-evm
@@ -2228,11 +2228,11 @@ repositories:
   category: SDKs & Tooling
   stars: 5058
   stats:
-    stars: 5177
-    contributors: 392
+    stars: 5178
+    contributors: 391
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-12-23T22:41:49Z'
+    updated_at: '2026-12-24T11:06:48Z'
     language: Rust
 - name: mobile_app
   repo: anonmesh/mobile_app
@@ -2325,11 +2325,11 @@ repositories:
   category: SDKs & Tooling
   stars: 1330
   stats:
-    stars: 1347
+    stars: 1346
     contributors: 47
     last_activity: 2026-12-11 (Dec 11, 2026)
     archived: false
-    updated_at: '2026-12-16T17:58:49Z'
+    updated_at: '2026-12-24T16:44:13Z'
     language: TypeScript
 - name: solana-mcp-vybe
   repo: vybenetwork/solana-mcp-vybe
@@ -2337,11 +2337,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3709
+    stars: 3718
     contributors: 1
     last_activity: Last commit (Dec 17, 2026)
     archived: false
-    updated_at: '2026-12-24T03:28:41Z'
+    updated_at: '2026-12-24T17:48:09Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list
@@ -2606,11 +2606,11 @@ repositories:
   category: SDKs & Tooling
   stars: 132
   stats:
-    stars: 258
+    stars: 257
     contributors: 1
     last_activity: Last commit (Nov 12, 2026)
     archived: false
-    updated_at: '2026-12-23T11:30:00Z'
+    updated_at: '2026-12-24T05:09:43Z'
     language: Python
 - name: AgenC
   repo: tetsuo-ai/AgenC
@@ -2714,11 +2714,11 @@ repositories:
   category: SDKs & Tooling
   stars: 230
   stats:
-    stars: 258
+    stars: 257
     contributors: 1
     last_activity: Last commit (Nov 12, 2026)
     archived: false
-    updated_at: '2026-12-23T11:30:00Z'
+    updated_at: '2026-12-24T05:09:43Z'
     language: Python
 - name: piprail
   repo: piprail/piprail
@@ -2752,11 +2752,11 @@ repositories:
   category: SDKs & Tooling
   stars: 239
   stats:
-    stars: 258
+    stars: 257
     contributors: 1
     last_activity: Last commit (Nov 12, 2026)
     archived: false
-    updated_at: '2026-12-23T11:30:00Z'
+    updated_at: '2026-12-24T05:09:43Z'
     language: Python
 - name: jupiter-go
   repo: ilkamo/jupiter-go
