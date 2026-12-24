@@ -5,11 +5,11 @@ repositories:
     transitioned to Agave
   category: Infrastructure
   stats:
-    stars: 14969
+    stars: 14970
     contributors: 351
     last_activity: v1.18.26 (Oct 12, 2024)
     archived: true
-    updated_at: '2026-12-23T15:57:03Z'
+    updated_at: '2026-12-23T19:52:47Z'
     language: Rust
 - name: Agave (validator)
   repo: anza-xyz/agave
@@ -39,11 +39,11 @@ repositories:
     CLI)
   category: SDKs & Tooling
   stats:
-    stars: 5175
+    stars: 5177
     contributors: 392
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-12-23T03:13:52Z'
+    updated_at: '2026-12-23T22:41:49Z'
     language: Rust
 - name: Solana Web3.js (v1.x)
   repo: solana-foundation/solana-web3.js
@@ -96,11 +96,11 @@ repositories:
   description: Core NFT/fungible token metadata program & SDKs
   category: NFTs & Programs
   stats:
-    stars: 256
+    stars: 257
     contributors: 36
     last_activity: js@v4.0.0 (Nov 10, 2026)
     archived: false
-    updated_at: '2026-12-01T07:35:48Z'
+    updated_at: '2026-12-24T02:30:01Z'
     language: Rust
 - name: Candy Machine (Core)
   repo: metaplex-foundation/mpl-core-candy-machine
@@ -174,11 +174,11 @@ repositories:
   category: SDKs & Tooling
   stars: 4533
   stats:
-    stars: 5175
+    stars: 5177
     contributors: 392
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-12-23T03:13:52Z'
+    updated_at: '2026-12-23T22:41:49Z'
     language: Rust
 - name: carbon
   repo: sevenlabs-hq/carbon
@@ -313,11 +313,11 @@ repositories:
   category: SDKs & Tooling
   stars: 329
   stats:
-    stars: 383
+    stars: 384
     contributors: 12
     last_activity: Last commit (Jun 03, 2026)
     archived: false
-    updated_at: '2026-12-12T08:29:44Z'
+    updated_at: '2026-12-24T02:14:36Z'
     language: TypeScript
 - name: gill
   repo: DecalLabs/gill
@@ -2228,11 +2228,11 @@ repositories:
   category: SDKs & Tooling
   stars: 5058
   stats:
-    stars: 5175
+    stars: 5177
     contributors: 392
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-12-23T03:13:52Z'
+    updated_at: '2026-12-23T22:41:49Z'
     language: Rust
 - name: mobile_app
   repo: anonmesh/mobile_app
@@ -2337,11 +2337,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3706
+    stars: 3709
     contributors: 1
     last_activity: Last commit (Dec 17, 2026)
     archived: false
-    updated_at: '2026-12-23T18:21:37Z'
+    updated_at: '2026-12-24T03:28:41Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list
@@ -2805,11 +2805,11 @@ repositories:
   category: Payments
   stars: 73
   stats:
-    stars: 10
+    stars: 6
     contributors: 1
     last_activity: v0.5.118 (Nov 25, 2026)
     archived: false
-    updated_at: '2026-12-21T19:30:51Z'
+    updated_at: '2026-12-24T02:42:11Z'
     language: TypeScript
 - name: jupiter-v6-atomic-arbitrage-bot
   repo: soderberg65595/jupiter-v6-atomic-arbitrage-bot
@@ -2869,11 +2869,11 @@ repositories:
   category: SDKs & Tooling
   stars: 122
   stats:
-    stars: 68
+    stars: 3
     contributors: 1
     last_activity: Last commit (Dec 14, 2026)
     archived: false
-    updated_at: '2026-12-23T18:29:29Z'
+    updated_at: '2026-12-23T21:18:38Z'
     language: Rust
 - name: Solana-Geyser-gRPC-Stream-Client
   repo: Talonalrescue/Solana-Geyser-gRPC-Stream-Client
@@ -2882,11 +2882,11 @@ repositories:
   category: NFTs & Programs
   stars: 97
   stats:
-    stars: 65
+    stars: 9
     contributors: 1
     last_activity: v2.9 (Dec 17, 2026)
     archived: false
-    updated_at: '2026-12-22T00:28:10Z'
+    updated_at: '2026-12-23T21:21:39Z'
     language: null
 search_queries:
 - solana framework language:rust stars:>50
