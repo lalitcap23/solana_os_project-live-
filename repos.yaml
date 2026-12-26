@@ -16,11 +16,11 @@ repositories:
   description: Current Solana validator implementation maintained by Anza
   category: Infrastructure
   stats:
-    stars: 2025
+    stars: 2026
     contributors: 359
     last_activity: v4.5.2 (Dec 22, 2026)
     archived: false
-    updated_at: '2026-12-24T21:30:39Z'
+    updated_at: '2026-12-26T15:49:26Z'
     language: Rust
 - name: Solana SDK (Rust)
   repo: anza-xyz/solana-sdk
@@ -39,11 +39,11 @@ repositories:
     CLI)
   category: SDKs & Tooling
   stats:
-    stars: 5178
+    stars: 5179
     contributors: 391
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-12-24T23:50:59Z'
+    updated_at: '2026-12-26T07:29:04Z'
     language: Rust
 - name: Solana Web3.js (v1.x)
   repo: solana-foundation/solana-web3.js
@@ -62,11 +62,11 @@ repositories:
   description: Modular TypeScript wallet adapters and UI components
   category: Wallets & Mobile
   stats:
-    stars: 2037
+    stars: 2038
     contributors: 116
     last_activity: '@solana/wallet-adapter-example@0.18.44 (Oct 06, 2026)'
     archived: false
-    updated_at: '2026-12-22T21:45:38Z'
+    updated_at: '2026-12-26T10:40:58Z'
     language: TypeScript
 - name: Solana Program Library (legacy)
   repo: solana-labs/solana-program-library
@@ -78,7 +78,7 @@ repositories:
     contributors: 233
     last_activity: stake-pool-v2.0.1 (Nov 20, 2024)
     archived: true
-    updated_at: '2026-12-25T05:54:35Z'
+    updated_at: '2026-12-26T04:44:29Z'
     language: Rust
 - name: SPL Libraries (new org)
   repo: solana-program/libraries
@@ -174,11 +174,11 @@ repositories:
   category: SDKs & Tooling
   stars: 4533
   stats:
-    stars: 5178
+    stars: 5179
     contributors: 391
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-12-24T23:50:59Z'
+    updated_at: '2026-12-26T07:29:04Z'
     language: Rust
 - name: carbon
   repo: sevenlabs-hq/carbon
@@ -855,7 +855,7 @@ repositories:
   stats:
     stars: 986
     contributors: 38
-    last_activity: Last commit (Dec 25, 2026)
+    last_activity: Last commit (Dec 26, 2026)
     archived: false
     updated_at: '2026-12-19T08:49:40Z'
     language: Rust
@@ -943,11 +943,11 @@ repositories:
   category: DeFi
   stars: 125
   stats:
-    stars: 373
+    stars: 374
     contributors: 15
     last_activity: v12.0.1 (Dec 08, 2026)
     archived: false
-    updated_at: '2026-12-24T17:08:02Z'
+    updated_at: '2026-12-26T10:28:38Z'
     language: Rust
 - name: radar
   repo: Auditware/radar
@@ -1944,11 +1944,11 @@ repositories:
   category: DeFi
   stars: 565
   stats:
-    stars: 585
+    stars: 586
     contributors: 6
     last_activity: v0.1.2 (Apr 11, 2025)
     archived: false
-    updated_at: '2026-12-21T04:44:42Z'
+    updated_at: '2026-12-26T10:28:26Z'
     language: TypeScript
 - name: Prediction-Market-Smart-Contract-Solana
   repo: 0xAxon7/Prediction-Market-Smart-Contract-Solana
@@ -2228,11 +2228,11 @@ repositories:
   category: SDKs & Tooling
   stars: 5058
   stats:
-    stars: 5178
+    stars: 5179
     contributors: 391
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-12-24T23:50:59Z'
+    updated_at: '2026-12-26T07:29:04Z'
     language: Rust
 - name: mobile_app
   repo: anonmesh/mobile_app
@@ -2337,11 +2337,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3731
+    stars: 3740
     contributors: 1
     last_activity: Last commit (Dec 17, 2026)
     archived: false
-    updated_at: '2026-12-26T03:09:03Z'
+    updated_at: '2026-12-26T16:23:43Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list
@@ -2619,11 +2619,11 @@ repositories:
   category: SDKs & Tooling
   stars: 197
   stats:
-    stars: 201
+    stars: 202
     contributors: 8
     last_activity: v1.0.0 (Mar 18, 2026)
     archived: false
-    updated_at: '2026-12-15T12:36:13Z'
+    updated_at: '2026-12-26T05:51:58Z'
     language: TypeScript
 - name: memecoin-trading-bot
   repo: slightlyuseless/memecoin-trading-bot
@@ -2895,11 +2895,11 @@ repositories:
   category: Wallets & Mobile
   stars: 225
   stats:
-    stars: 280
+    stars: 356
     contributors: 1
     last_activity: Last commit (Dec 24, 2026)
     archived: false
-    updated_at: '2026-12-26T03:49:48Z'
+    updated_at: '2026-12-26T17:08:26Z'
     language: Rust
 - name: memecoin-paper-trading
   repo: blixtrade/memecoin-paper-trading
@@ -2908,11 +2908,11 @@ repositories:
   category: DeFi
   stars: 8
   stats:
-    stars: 8
+    stars: 11
     contributors: 6
     last_activity: v1.0.0 (Nov 19, 2026)
     archived: false
-    updated_at: '2026-12-26T02:48:39Z'
+    updated_at: '2026-12-26T15:00:34Z'
     language: JavaScript
 search_queries:
 - solana framework language:rust stars:>50
