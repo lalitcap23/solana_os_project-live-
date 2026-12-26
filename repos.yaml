@@ -5,11 +5,11 @@ repositories:
     transitioned to Agave
   category: Infrastructure
   stats:
-    stars: 14969
+    stars: 14971
     contributors: 351
     last_activity: v1.18.26 (Oct 12, 2024)
     archived: true
-    updated_at: '2026-12-25T05:54:31Z'
+    updated_at: '2026-12-25T21:52:00Z'
     language: Rust
 - name: Agave (validator)
   repo: anza-xyz/agave
@@ -228,7 +228,7 @@ repositories:
     contributors: 7
     last_activity: 2.1.0 (Oct 23, 2024)
     archived: false
-    updated_at: '2026-12-19T06:21:26Z'
+    updated_at: '2026-12-26T03:00:24Z'
     language: Rust
 - name: nautilus
   repo: nautilus-project/nautilus
@@ -2197,7 +2197,7 @@ repositories:
   stars: 167
   stats:
     stars: 343
-    contributors: 12
+    contributors: 13
     last_activity: v1.0.10 (Nov 11, 2026)
     archived: false
     updated_at: '2026-12-25T17:48:39Z'
@@ -2241,11 +2241,11 @@ repositories:
   category: Wallets & Mobile
   stars: 16
   stats:
-    stars: 26
+    stars: 27
     contributors: 2
     last_activity: v1.0.3 (Jun 03, 2026)
     archived: false
-    updated_at: '2026-11-08T22:44:32Z'
+    updated_at: '2026-12-25T19:00:04Z'
     language: TypeScript
 - name: teller-solana-dapp
   repo: NadirAliOfficial/teller-solana-dapp
@@ -2325,11 +2325,11 @@ repositories:
   category: SDKs & Tooling
   stars: 1330
   stats:
-    stars: 1346
+    stars: 1347
     contributors: 47
     last_activity: 2026-12-11 (Dec 11, 2026)
     archived: false
-    updated_at: '2026-12-24T16:44:13Z'
+    updated_at: '2026-12-25T19:38:04Z'
     language: TypeScript
 - name: solana-mcp-vybe
   repo: vybenetwork/solana-mcp-vybe
@@ -2337,11 +2337,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3729
+    stars: 3731
     contributors: 1
     last_activity: Last commit (Dec 17, 2026)
     archived: false
-    updated_at: '2026-12-25T17:54:01Z'
+    updated_at: '2026-12-26T03:09:03Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list
@@ -2895,12 +2895,25 @@ repositories:
   category: Wallets & Mobile
   stars: 225
   stats:
-    stars: 260
+    stars: 280
     contributors: 1
     last_activity: Last commit (Dec 24, 2026)
     archived: false
-    updated_at: '2026-12-25T09:44:25Z'
+    updated_at: '2026-12-26T03:49:48Z'
     language: Rust
+- name: memecoin-paper-trading
+  repo: blixtrade/memecoin-paper-trading
+  description: 'Paper trading for Solana memecoins in the terminal: buy and sell any
+    token with fake SOL, filled at real Jupiter quotes with price impact.'
+  category: DeFi
+  stars: 8
+  stats:
+    stars: 8
+    contributors: 6
+    last_activity: v1.0.0 (Nov 19, 2026)
+    archived: false
+    updated_at: '2026-12-26T02:48:39Z'
+    language: JavaScript
 search_queries:
 - solana framework language:rust stars:>50
 - solana sdk language:typescript stars:>20
