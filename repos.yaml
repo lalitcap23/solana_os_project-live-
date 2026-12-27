@@ -5,11 +5,11 @@ repositories:
     transitioned to Agave
   category: Infrastructure
   stats:
-    stars: 14971
+    stars: 14970
     contributors: 351
     last_activity: v1.18.26 (Oct 12, 2024)
     archived: true
-    updated_at: '2026-12-25T21:52:00Z'
+    updated_at: '2026-12-27T03:26:58Z'
     language: Rust
 - name: Agave (validator)
   repo: anza-xyz/agave
@@ -468,11 +468,11 @@ repositories:
   category: SDKs & Tooling
   stars: 289
   stats:
-    stars: 132
+    stars: 136
     contributors: 1
     last_activity: Last commit (Dec 23, 2026)
     archived: false
-    updated_at: '2026-12-24T13:43:37Z'
+    updated_at: '2026-12-26T19:43:00Z'
     language: TypeScript
 - name: anchorpy
   repo: kevinheavey/anchorpy
@@ -528,11 +528,11 @@ repositories:
   category: NFTs & Programs
   stars: 634
   stats:
-    stars: 645
+    stars: 646
     contributors: 64
     last_activity: Last commit (Oct 26, 2026)
     archived: false
-    updated_at: '2026-12-23T03:06:42Z'
+    updated_at: '2026-12-27T00:50:33Z'
     language: Rust
 - name: treat-toolbox
   repo: theskeletoncrew/treat-toolbox
@@ -615,11 +615,11 @@ repositories:
   category: DeFi
   stars: 187
   stats:
-    stars: 204
+    stars: 205
     contributors: 2
     last_activity: v0.1.6 (Jul 18, 2025)
     archived: false
-    updated_at: '2026-12-23T03:06:53Z'
+    updated_at: '2026-12-26T18:36:21Z'
     language: TypeScript
 - name: espresso-cash-public
   repo: espresso-cash/espresso-cash-public
@@ -2096,11 +2096,11 @@ repositories:
   category: SDKs & Tooling
   stars: 352
   stats:
-    stars: 132
+    stars: 136
     contributors: 1
     last_activity: Last commit (Dec 23, 2026)
     archived: false
-    updated_at: '2026-12-24T13:43:37Z'
+    updated_at: '2026-12-26T19:43:00Z'
     language: TypeScript
 - name: prediction-market-smart-contract-solana-evm
   repo: L9T-Development/prediction-market-smart-contract-solana-evm
@@ -2337,11 +2337,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3740
+    stars: 3748
     contributors: 1
     last_activity: Last commit (Dec 17, 2026)
     archived: false
-    updated_at: '2026-12-26T16:23:43Z'
+    updated_at: '2026-12-27T03:34:17Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list
@@ -2895,11 +2895,11 @@ repositories:
   category: Wallets & Mobile
   stars: 225
   stats:
-    stars: 356
+    stars: 417
     contributors: 1
     last_activity: Last commit (Dec 24, 2026)
     archived: false
-    updated_at: '2026-12-26T17:08:26Z'
+    updated_at: '2026-12-27T03:14:22Z'
     language: Rust
 - name: memecoin-paper-trading
   repo: blixtrade/memecoin-paper-trading
@@ -2908,12 +2908,26 @@ repositories:
   category: DeFi
   stars: 8
   stats:
-    stars: 11
+    stars: 14
     contributors: 6
     last_activity: v1.0.0 (Nov 19, 2026)
     archived: false
-    updated_at: '2026-12-26T15:00:34Z'
+    updated_at: '2026-12-27T02:07:16Z'
     language: JavaScript
+- name: Crust
+  repo: Solizardking/Crust
+  description: A new proof-oriented, Rust-inspired programming language and standard
+    library for blockchain and finance.🦞solana formal-verification smart-contracts
+    programming-language compiler sbpf z3 lean4 developer-tools blockchain
+  category: DeFi
+  stars: 97
+  stats:
+    stars: 97
+    contributors: 39
+    last_activity: v.2.0 (Dec 22, 2026)
+    archived: false
+    updated_at: '2026-12-27T02:02:53Z'
+    language: Python
 search_queries:
 - solana framework language:rust stars:>50
 - solana sdk language:typescript stars:>20
