@@ -9,7 +9,7 @@ repositories:
     contributors: 351
     last_activity: v1.18.26 (Oct 12, 2024)
     archived: true
-    updated_at: '2026-12-27T03:26:58Z'
+    updated_at: '2026-12-27T07:19:41Z'
     language: Rust
 - name: Agave (validator)
   repo: anza-xyz/agave
@@ -276,11 +276,11 @@ repositories:
   category: SDKs & Tooling
   stars: 4135
   stats:
-    stars: 4127
+    stars: 4126
     contributors: 12
     last_activity: Last commit (Apr 26, 2023)
     archived: false
-    updated_at: '2026-12-17T09:36:31Z'
+    updated_at: '2026-12-27T08:17:24Z'
     language: TypeScript
 - name: kit
   repo: anza-xyz/kit
@@ -504,11 +504,11 @@ repositories:
   category: NFTs & Programs
   stars: 3345
   stats:
-    stars: 3348
+    stars: 3349
     contributors: 154
     last_activity: v1.2.0 (Mar 16, 2022)
     archived: false
-    updated_at: '2026-12-17T11:49:15Z'
+    updated_at: '2026-12-27T05:28:48Z'
     language: null
 - name: metaboss
   repo: samuelvanderwaal/metaboss
@@ -615,11 +615,11 @@ repositories:
   category: DeFi
   stars: 187
   stats:
-    stars: 205
+    stars: 204
     contributors: 2
     last_activity: v0.1.6 (Jul 18, 2025)
     archived: false
-    updated_at: '2026-12-26T18:36:21Z'
+    updated_at: '2026-12-27T04:05:00Z'
     language: TypeScript
 - name: espresso-cash-public
   repo: espresso-cash/espresso-cash-public
@@ -853,11 +853,11 @@ repositories:
   category: SDKs & Tooling
   stars: 816
   stats:
-    stars: 986
+    stars: 987
     contributors: 38
-    last_activity: Last commit (Dec 26, 2026)
+    last_activity: Last commit (Dec 27, 2026)
     archived: false
-    updated_at: '2026-12-19T08:49:40Z'
+    updated_at: '2026-12-27T11:30:27Z'
     language: Rust
 - name: pirate-bootcamp
   repo: solana-developers/pirate-bootcamp
@@ -943,11 +943,11 @@ repositories:
   category: DeFi
   stars: 125
   stats:
-    stars: 374
+    stars: 375
     contributors: 15
     last_activity: v12.0.1 (Dec 08, 2026)
     archived: false
-    updated_at: '2026-12-26T10:28:38Z'
+    updated_at: '2026-12-27T13:43:39Z'
     language: Rust
 - name: radar
   repo: Auditware/radar
@@ -1317,11 +1317,11 @@ repositories:
   category: Wallets & Mobile
   stars: 43
   stats:
-    stars: 52
+    stars: 53
     contributors: 2
     last_activity: v3.2.0 (Apr 30, 2024)
     archived: false
-    updated_at: '2026-11-18T05:06:20Z'
+    updated_at: '2026-12-27T12:29:57Z'
     language: Dart
 - name: solana-nft-anchor
   repo: 687c/solana-nft-anchor
@@ -2337,11 +2337,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3748
+    stars: 3759
     contributors: 1
     last_activity: Last commit (Dec 17, 2026)
     archived: false
-    updated_at: '2026-12-27T03:34:17Z'
+    updated_at: '2026-12-27T16:57:20Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list
@@ -2895,11 +2895,11 @@ repositories:
   category: Wallets & Mobile
   stars: 225
   stats:
-    stars: 417
+    stars: 437
     contributors: 1
     last_activity: Last commit (Dec 24, 2026)
     archived: false
-    updated_at: '2026-12-27T03:14:22Z'
+    updated_at: '2026-12-27T12:01:27Z'
     language: Rust
 - name: memecoin-paper-trading
   repo: blixtrade/memecoin-paper-trading
@@ -2922,11 +2922,24 @@ repositories:
   category: DeFi
   stars: 97
   stats:
-    stars: 97
-    contributors: 39
+    stars: 127
+    contributors: 40
     last_activity: v.2.0 (Dec 22, 2026)
     archived: false
-    updated_at: '2026-12-27T02:02:53Z'
+    updated_at: '2026-12-27T17:41:45Z'
+    language: Python
+- name: solathon
+  repo: GitBolt/solathon
+  description: '⚡ Pure-Python SDK for Solana: RPC, Token-2022, Anchor, x402, and AI
+    agent tools.'
+  category: Wallets & Mobile
+  stars: 105
+  stats:
+    stars: 105
+    contributors: 15
+    last_activity: v3.1.0 (Dec 27, 2026)
+    archived: false
+    updated_at: '2026-12-27T07:43:41Z'
     language: Python
 search_queries:
 - solana framework language:rust stars:>50
