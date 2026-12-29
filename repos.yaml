@@ -40,7 +40,7 @@ repositories:
   category: SDKs & Tooling
   stats:
     stars: 5179
-    contributors: 391
+    contributors: 392
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
     updated_at: '2026-12-28T22:42:54Z'
@@ -51,11 +51,11 @@ repositories:
     as @solana/kit)
   category: SDKs & Tooling
   stats:
-    stars: 2782
+    stars: 2783
     contributors: 135
     last_activity: v3.2.1 (Nov 10, 2026)
     archived: false
-    updated_at: '2026-12-28T15:36:48Z'
+    updated_at: '2026-12-29T14:11:59Z'
     language: TypeScript
 - name: Wallet Adapter
   repo: anza-xyz/wallet-adapter
@@ -74,11 +74,11 @@ repositories:
     to new org
   category: Programs (SPL)
   stats:
-    stars: 4241
+    stars: 4240
     contributors: 233
     last_activity: stake-pool-v2.0.1 (Nov 20, 2024)
     archived: true
-    updated_at: '2026-12-28T15:36:42Z'
+    updated_at: '2026-12-29T17:49:35Z'
     language: Rust
 - name: SPL Libraries (new org)
   repo: solana-program/libraries
@@ -175,7 +175,7 @@ repositories:
   stars: 4533
   stats:
     stars: 5179
-    contributors: 391
+    contributors: 392
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
     updated_at: '2026-12-28T22:42:54Z'
@@ -459,7 +459,7 @@ repositories:
     contributors: 2
     last_activity: Last commit (Dec 06, 2025)
     archived: false
-    updated_at: '2026-12-25T17:09:33Z'
+    updated_at: '2026-12-29T18:05:04Z'
     language: null
 - name: Pumpfun-solana-smart-contract
   repo: cutupdev/Pumpfun-solana-smart-contract
@@ -589,11 +589,11 @@ repositories:
   category: NFTs & Programs
   stars: 109
   stats:
-    stars: 121
+    stars: 122
     contributors: 21
     last_activity: v0.6.8 (Feb 22, 2023)
     archived: false
-    updated_at: '2026-12-19T06:21:29Z'
+    updated_at: '2026-12-29T17:42:07Z'
     language: Rust
 - name: solana-anchor-react-minimal-example
   repo: 256hax/solana-anchor-react-minimal-example
@@ -855,7 +855,7 @@ repositories:
   stats:
     stars: 987
     contributors: 37
-    last_activity: Last commit (Dec 28, 2026)
+    last_activity: Last commit (Dec 29, 2026)
     archived: false
     updated_at: '2026-12-27T11:30:27Z'
     language: Rust
@@ -929,11 +929,11 @@ repositories:
   category: SDKs & Tooling
   stars: 135
   stats:
-    stars: 172
+    stars: 171
     contributors: 3
     last_activity: Last commit (Nov 25, 2025)
     archived: false
-    updated_at: '2026-12-23T03:07:43Z'
+    updated_at: '2026-12-29T17:49:09Z'
     language: Rust
 - name: sol-trade-sdk
   repo: 0xfnzero/sol-trade-sdk
@@ -2200,7 +2200,7 @@ repositories:
     contributors: 13
     last_activity: v1.0.10 (Nov 11, 2026)
     archived: false
-    updated_at: '2026-12-25T17:48:39Z'
+    updated_at: '2026-12-29T18:09:41Z'
     language: TypeScript
 - name: Ros-X402-Node
   repo: homebrewroboticsclub/Ros-X402-Node
@@ -2229,7 +2229,7 @@ repositories:
   stars: 5058
   stats:
     stars: 5179
-    contributors: 391
+    contributors: 392
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
     updated_at: '2026-12-28T22:42:54Z'
@@ -2337,11 +2337,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3775
+    stars: 3792
     contributors: 1
     last_activity: Last commit (Dec 17, 2026)
     archived: false
-    updated_at: '2026-12-28T23:16:54Z'
+    updated_at: '2026-12-29T18:44:01Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list
@@ -2469,11 +2469,11 @@ repositories:
   category: Wallets & Mobile
   stars: 204
   stats:
-    stars: 214
+    stars: 213
     contributors: 330
     last_activity: release/mainnet-v1.4.6 (Dec 13, 2026)
     archived: false
-    updated_at: '2026-12-14T11:08:25Z'
+    updated_at: '2026-12-29T14:58:01Z'
     language: Rust
 - name: solana-mmaker
   repo: gianlucamazza/solana-mmaker
@@ -2619,11 +2619,11 @@ repositories:
   category: SDKs & Tooling
   stars: 197
   stats:
-    stars: 202
+    stars: 203
     contributors: 8
     last_activity: v1.0.0 (Mar 18, 2026)
     archived: false
-    updated_at: '2026-12-26T05:51:58Z'
+    updated_at: '2026-12-29T13:20:35Z'
     language: TypeScript
 - name: memecoin-trading-bot
   repo: slightlyuseless/memecoin-trading-bot
@@ -2869,11 +2869,11 @@ repositories:
   category: SDKs & Tooling
   stars: 122
   stats:
-    stars: 3
+    stars: 2
     contributors: 1
     last_activity: Last commit (Dec 14, 2026)
     archived: false
-    updated_at: '2026-12-23T21:18:38Z'
+    updated_at: '2026-12-29T17:53:25Z'
     language: Rust
 - name: Solana-Geyser-gRPC-Stream-Client
   repo: Talonalrescue/Solana-Geyser-gRPC-Stream-Client
@@ -2895,11 +2895,11 @@ repositories:
   category: Wallets & Mobile
   stars: 225
   stats:
-    stars: 481
+    stars: 498
     contributors: 1
-    last_activity: Last commit (Dec 28, 2026)
+    last_activity: Last commit (Dec 29, 2026)
     archived: false
-    updated_at: '2026-12-29T04:52:48Z'
+    updated_at: '2026-12-29T15:20:27Z'
     language: Rust
 - name: memecoin-paper-trading
   repo: blixtrade/memecoin-paper-trading
@@ -2922,11 +2922,11 @@ repositories:
   category: DeFi
   stars: 97
   stats:
-    stars: 155
+    stars: 160
     contributors: 53
     last_activity: v.2.0 (Dec 22, 2026)
     archived: false
-    updated_at: '2026-12-29T00:36:21Z'
+    updated_at: '2026-12-29T18:27:08Z'
     language: Python
 - name: solathon
   repo: GitBolt/solathon
