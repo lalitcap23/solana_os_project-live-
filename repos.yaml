@@ -5,11 +5,11 @@ repositories:
     transitioned to Agave
   category: Infrastructure
   stats:
-    stars: 14973
+    stars: 14972
     contributors: 351
     last_activity: v1.18.26 (Oct 12, 2024)
     archived: true
-    updated_at: '2026-12-30T04:19:27Z'
+    updated_at: '2026-12-30T12:31:17Z'
     language: Rust
 - name: Agave (validator)
   repo: anza-xyz/agave
@@ -20,7 +20,7 @@ repositories:
     contributors: 359
     last_activity: v4.5.2 (Dec 22, 2026)
     archived: false
-    updated_at: '2026-12-30T02:45:14Z'
+    updated_at: '2026-12-30T17:20:03Z'
     language: Rust
 - name: Solana SDK (Rust)
   repo: anza-xyz/solana-sdk
@@ -288,11 +288,11 @@ repositories:
   category: SDKs & Tooling
   stars: 511
   stats:
-    stars: 707
+    stars: 706
     contributors: 189
     last_activity: v8.7.0 (Dec 18, 2026)
     archived: false
-    updated_at: '2026-12-23T03:06:39Z'
+    updated_at: '2026-12-30T11:32:47Z'
     language: TypeScript
 - name: js
   repo: metaplex-foundation/js
@@ -315,7 +315,7 @@ repositories:
   stats:
     stars: 384
     contributors: 12
-    last_activity: Last commit (Jun 03, 2026)
+    last_activity: Last commit (Dec 30, 2026)
     archived: false
     updated_at: '2026-12-24T02:14:36Z'
     language: TypeScript
@@ -372,11 +372,11 @@ repositories:
   category: SDKs & Tooling
   stars: 1247
   stats:
-    stars: 1439
+    stars: 1438
     contributors: 74
     last_activity: Last commit (Dec 23, 2026)
     archived: false
-    updated_at: '2026-12-25T09:41:28Z'
+    updated_at: '2026-12-30T09:23:46Z'
     language: Rust
 - name: Solana_Dice_SmartContract
   repo: kinexbt/Solana_Dice_SmartContract
@@ -455,11 +455,11 @@ repositories:
   category: SDKs & Tooling
   stars: 293
   stats:
-    stars: 603
+    stars: 602
     contributors: 2
     last_activity: Last commit (Dec 06, 2025)
     archived: false
-    updated_at: '2026-12-29T18:05:04Z'
+    updated_at: '2026-12-30T09:23:39Z'
     language: null
 - name: Pumpfun-solana-smart-contract
   repo: cutupdev/Pumpfun-solana-smart-contract
@@ -853,11 +853,11 @@ repositories:
   category: SDKs & Tooling
   stars: 816
   stats:
-    stars: 987
+    stars: 986
     contributors: 37
-    last_activity: Last commit (Dec 29, 2026)
+    last_activity: Last commit (Dec 30, 2026)
     archived: false
-    updated_at: '2026-12-27T11:30:27Z'
+    updated_at: '2026-12-30T09:45:46Z'
     language: Rust
 - name: pirate-bootcamp
   repo: solana-developers/pirate-bootcamp
@@ -2337,11 +2337,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3793
+    stars: 3803
     contributors: 1
     last_activity: Last commit (Dec 17, 2026)
     archived: false
-    updated_at: '2026-12-29T20:17:37Z'
+    updated_at: '2026-12-30T17:17:48Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list
@@ -2361,11 +2361,11 @@ repositories:
   category: SDKs & Tooling
   stars: 1416
   stats:
-    stars: 1439
+    stars: 1438
     contributors: 74
     last_activity: Last commit (Dec 23, 2026)
     archived: false
-    updated_at: '2026-12-25T09:41:28Z'
+    updated_at: '2026-12-30T09:23:46Z'
     language: Rust
 - name: coinflip-casino
   repo: xxniiinxx/coinflip-casino
@@ -2623,7 +2623,7 @@ repositories:
     contributors: 8
     last_activity: v1.0.0 (Mar 18, 2026)
     archived: false
-    updated_at: '2026-12-29T13:20:35Z'
+    updated_at: '2026-12-30T09:07:26Z'
     language: TypeScript
 - name: memecoin-trading-bot
   repo: slightlyuseless/memecoin-trading-bot
@@ -2895,11 +2895,11 @@ repositories:
   category: Wallets & Mobile
   stars: 225
   stats:
-    stars: 515
+    stars: 556
     contributors: 1
     last_activity: Last commit (Dec 29, 2026)
     archived: false
-    updated_at: '2026-12-30T04:18:49Z'
+    updated_at: '2026-12-30T18:40:45Z'
     language: Rust
 - name: memecoin-paper-trading
   repo: blixtrade/memecoin-paper-trading
@@ -2922,11 +2922,11 @@ repositories:
   category: DeFi
   stars: 97
   stats:
-    stars: 164
+    stars: 173
     contributors: 54
     last_activity: v.2.0 (Dec 22, 2026)
     archived: false
-    updated_at: '2026-12-30T02:03:33Z'
+    updated_at: '2026-12-30T17:38:37Z'
     language: Python
 - name: solathon
   repo: GitBolt/solathon
