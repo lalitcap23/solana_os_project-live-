@@ -5,11 +5,11 @@ repositories:
     transitioned to Agave
   category: Infrastructure
   stats:
-    stars: 14972
+    stars: 14971
     contributors: 351
     last_activity: v1.18.26 (Oct 12, 2024)
     archived: true
-    updated_at: '2026-12-30T12:31:17Z'
+    updated_at: '2026-12-31T02:12:27Z'
     language: Rust
 - name: Agave (validator)
   repo: anza-xyz/agave
@@ -313,11 +313,11 @@ repositories:
   category: SDKs & Tooling
   stars: 329
   stats:
-    stars: 384
+    stars: 383
     contributors: 12
     last_activity: Last commit (Dec 30, 2026)
     archived: false
-    updated_at: '2026-12-24T02:14:36Z'
+    updated_at: '2026-12-31T04:15:09Z'
     language: TypeScript
 - name: gill
   repo: DecalLabs/gill
@@ -2337,11 +2337,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3803
+    stars: 3808
     contributors: 1
     last_activity: Last commit (Dec 17, 2026)
     archived: false
-    updated_at: '2026-12-30T17:17:48Z'
+    updated_at: '2026-12-31T02:39:09Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list
@@ -2530,11 +2530,11 @@ repositories:
   category: Wallets & Mobile
   stars: 24
   stats:
-    stars: 29
+    stars: 30
     contributors: 2
     last_activity: v0.6.9 (Nov 03, 2026)
     archived: false
-    updated_at: '2026-12-25T09:41:46Z'
+    updated_at: '2026-12-30T21:41:31Z'
     language: Rust
 - name: Solgrid.Jupiter
   repo: Lak1Lay/Solgrid.Jupiter
@@ -2619,11 +2619,11 @@ repositories:
   category: SDKs & Tooling
   stars: 197
   stats:
-    stars: 203
+    stars: 204
     contributors: 8
     last_activity: v1.0.0 (Mar 18, 2026)
     archived: false
-    updated_at: '2026-12-30T09:07:26Z'
+    updated_at: '2026-12-30T23:47:27Z'
     language: TypeScript
 - name: memecoin-trading-bot
   repo: slightlyuseless/memecoin-trading-bot
@@ -2895,11 +2895,11 @@ repositories:
   category: Wallets & Mobile
   stars: 225
   stats:
-    stars: 556
+    stars: 581
     contributors: 1
-    last_activity: Last commit (Dec 29, 2026)
+    last_activity: Last commit (Dec 31, 2026)
     archived: false
-    updated_at: '2026-12-30T18:40:45Z'
+    updated_at: '2026-12-31T00:27:13Z'
     language: Rust
 - name: memecoin-paper-trading
   repo: blixtrade/memecoin-paper-trading
@@ -2922,11 +2922,11 @@ repositories:
   category: DeFi
   stars: 97
   stats:
-    stars: 173
+    stars: 174
     contributors: 54
     last_activity: v.2.0 (Dec 22, 2026)
     archived: false
-    updated_at: '2026-12-30T17:38:37Z'
+    updated_at: '2026-12-30T23:17:50Z'
     language: Python
 - name: solathon
   repo: GitBolt/solathon
