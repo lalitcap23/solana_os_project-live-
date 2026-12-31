@@ -276,11 +276,11 @@ repositories:
   category: SDKs & Tooling
   stars: 4135
   stats:
-    stars: 4126
+    stars: 4127
     contributors: 12
     last_activity: Last commit (Apr 26, 2023)
     archived: false
-    updated_at: '2026-12-27T08:17:24Z'
+    updated_at: '2026-12-31T04:35:15Z'
     language: TypeScript
 - name: kit
   repo: anza-xyz/kit
@@ -855,7 +855,7 @@ repositories:
   stats:
     stars: 986
     contributors: 37
-    last_activity: Last commit (Dec 30, 2026)
+    last_activity: Last commit (Dec 31, 2026)
     archived: false
     updated_at: '2026-12-30T09:45:46Z'
     language: Rust
@@ -877,11 +877,11 @@ repositories:
   category: DeFi
   stars: 312
   stats:
-    stars: 308
+    stars: 307
     contributors: 3
     last_activity: Last commit (Jan 23, 2022)
     archived: true
-    updated_at: '2026-12-16T10:40:37Z'
+    updated_at: '2026-12-31T04:43:32Z'
     language: TypeScript
 - name: Solana-Arbitrage-Bot
   repo: ChangeYourself0613/Solana-Arbitrage-Bot
@@ -890,11 +890,11 @@ repositories:
   category: DeFi
   stars: 237
   stats:
-    stars: 295
+    stars: 296
     contributors: 1
     last_activity: solana-arbitrage-bot2 (May 26, 2025)
     archived: false
-    updated_at: '2026-12-02T19:58:54Z'
+    updated_at: '2026-12-31T07:16:07Z'
     language: Rust
 - name: anchor-escrow
   repo: ironaddicteddog/anchor-escrow
@@ -2270,11 +2270,11 @@ repositories:
   category: Wallets & Mobile
   stars: 127
   stats:
-    stars: 200
+    stars: 201
     contributors: 1
     last_activity: Last commit (Dec 16, 2026)
     archived: false
-    updated_at: '2026-12-20T16:55:33Z'
+    updated_at: '2026-12-31T13:18:57Z'
     language: TypeScript
 - name: jup
   repo: jerrywang33/jup
@@ -2337,11 +2337,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3808
+    stars: 3813
     contributors: 1
     last_activity: Last commit (Dec 17, 2026)
     archived: false
-    updated_at: '2026-12-31T02:39:09Z'
+    updated_at: '2026-12-31T18:16:13Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list
@@ -2654,11 +2654,11 @@ repositories:
   category: DeFi
   stars: 6
   stats:
-    stars: 17
+    stars: 18
     contributors: 1
     last_activity: v1.0.0 (Sep 13, 2026)
     archived: false
-    updated_at: '2026-12-17T09:46:53Z'
+    updated_at: '2026-12-31T08:21:26Z'
     language: TypeScript
 - name: Kaiser.charon
   repo: kaiserern/Kaiser.charon
@@ -2922,11 +2922,11 @@ repositories:
   category: DeFi
   stars: 97
   stats:
-    stars: 174
+    stars: 175
     contributors: 54
     last_activity: v.2.0 (Dec 22, 2026)
     archived: false
-    updated_at: '2026-12-30T23:17:50Z'
+    updated_at: '2026-12-31T17:40:58Z'
     language: Python
 - name: solathon
   repo: GitBolt/solathon
@@ -2941,6 +2941,20 @@ repositories:
     archived: false
     updated_at: '2026-12-27T07:43:41Z'
     language: Python
+- name: solana-rust-arbitrage-bot
+  repo: heartypicket/solana-rust-arbitrage-bot
+  description: High-performance Solana DEX arbitrage & trading bot in Rust with a
+    native TUI — triangular arb routed via Jupiter across Raydium, Orca & Meteora
+    with dry-run & risk controls
+  category: DeFi
+  stars: 149
+  stats:
+    stars: 149
+    contributors: 4
+    last_activity: v2.4.0 (Dec 31, 2026)
+    archived: false
+    updated_at: '2026-12-31T11:49:05Z'
+    language: Rust
 search_queries:
 - solana framework language:rust stars:>50
 - solana sdk language:typescript stars:>20
