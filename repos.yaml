@@ -43,7 +43,7 @@ repositories:
     contributors: 392
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-12-31T21:13:05Z'
+    updated_at: '2027-01-01T08:00:51Z'
     language: Rust
 - name: Solana Web3.js (v1.x)
   repo: solana-foundation/solana-web3.js
@@ -178,7 +178,7 @@ repositories:
     contributors: 392
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-12-31T21:13:05Z'
+    updated_at: '2027-01-01T08:00:51Z'
     language: Rust
 - name: carbon
   repo: sevenlabs-hq/carbon
@@ -468,11 +468,11 @@ repositories:
   category: SDKs & Tooling
   stars: 289
   stats:
-    stars: 137
+    stars: 138
     contributors: 1
     last_activity: Last commit (Dec 23, 2026)
     archived: false
-    updated_at: '2026-12-28T22:16:22Z'
+    updated_at: '2027-01-01T10:09:15Z'
     language: TypeScript
 - name: anchorpy
   repo: kevinheavey/anchorpy
@@ -855,7 +855,7 @@ repositories:
   stats:
     stars: 986
     contributors: 37
-    last_activity: Last commit (Dec 31, 2026)
+    last_activity: Last commit (Jan 01, 2027)
     archived: false
     updated_at: '2026-12-30T09:45:46Z'
     language: Rust
@@ -1132,11 +1132,11 @@ repositories:
   category: NFTs & Programs
   stars: 82
   stats:
-    stars: 83
+    stars: 82
     contributors: 1
     last_activity: Last commit (Mar 30, 2024)
     archived: false
-    updated_at: '2026-12-17T14:53:44Z'
+    updated_at: '2027-01-01T07:38:11Z'
     language: C#
 - name: solana-app-wallet
   repo: 0xPleiades/solana-app-wallet
@@ -2096,11 +2096,11 @@ repositories:
   category: SDKs & Tooling
   stars: 352
   stats:
-    stars: 137
+    stars: 138
     contributors: 1
     last_activity: Last commit (Dec 23, 2026)
     archived: false
-    updated_at: '2026-12-28T22:16:22Z'
+    updated_at: '2027-01-01T10:09:15Z'
     language: TypeScript
 - name: prediction-market-smart-contract-solana-evm
   repo: L9T-Development/prediction-market-smart-contract-solana-evm
@@ -2232,7 +2232,7 @@ repositories:
     contributors: 392
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-12-31T21:13:05Z'
+    updated_at: '2027-01-01T08:00:51Z'
     language: Rust
 - name: mobile_app
   repo: anonmesh/mobile_app
@@ -2337,11 +2337,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3818
+    stars: 3821
     contributors: 1
     last_activity: Last commit (Dec 17, 2026)
     archived: false
-    updated_at: '2027-01-01T04:50:39Z'
+    updated_at: '2027-01-01T19:05:28Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list
@@ -2895,11 +2895,11 @@ repositories:
   category: Wallets & Mobile
   stars: 225
   stats:
-    stars: 611
+    stars: 661
     contributors: 1
     last_activity: Last commit (Dec 31, 2026)
     archived: false
-    updated_at: '2027-01-01T04:42:18Z'
+    updated_at: '2027-01-01T18:53:04Z'
     language: Rust
 - name: memecoin-paper-trading
   repo: blixtrade/memecoin-paper-trading
