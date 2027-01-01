@@ -5,11 +5,11 @@ repositories:
     transitioned to Agave
   category: Infrastructure
   stats:
-    stars: 14971
+    stars: 14972
     contributors: 351
     last_activity: v1.18.26 (Oct 12, 2024)
     archived: true
-    updated_at: '2026-12-31T02:12:27Z'
+    updated_at: '2026-12-31T22:41:43Z'
     language: Rust
 - name: Agave (validator)
   repo: anza-xyz/agave
@@ -39,11 +39,11 @@ repositories:
     CLI)
   category: SDKs & Tooling
   stats:
-    stars: 5179
+    stars: 5178
     contributors: 392
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-12-28T22:42:54Z'
+    updated_at: '2026-12-31T21:13:05Z'
     language: Rust
 - name: Solana Web3.js (v1.x)
   repo: solana-foundation/solana-web3.js
@@ -174,11 +174,11 @@ repositories:
   category: SDKs & Tooling
   stars: 4533
   stats:
-    stars: 5179
+    stars: 5178
     contributors: 392
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-12-28T22:42:54Z'
+    updated_at: '2026-12-31T21:13:05Z'
     language: Rust
 - name: carbon
   repo: sevenlabs-hq/carbon
@@ -492,11 +492,11 @@ repositories:
   category: SDKs & Tooling
   stars: 263
   stats:
-    stars: 297
+    stars: 296
     contributors: 4
     last_activity: v1.0.0 (Jul 02, 2025)
     archived: false
-    updated_at: '2026-12-13T11:15:34Z'
+    updated_at: '2026-12-31T21:13:05Z'
     language: Go
 - name: metaplex
   repo: metaplex-foundation/metaplex
@@ -2075,11 +2075,11 @@ repositories:
   category: SDKs & Tooling
   stars: 61
   stats:
-    stars: 165
+    stars: 166
     contributors: 18
     last_activity: Last commit (Jul 13, 2026)
     archived: false
-    updated_at: '2026-12-07T12:04:27Z'
+    updated_at: '2026-12-31T22:32:12Z'
     language: Rust
 - name: solana-stablecoin
   repo: mooncty/solana-stablecoin
@@ -2228,11 +2228,11 @@ repositories:
   category: SDKs & Tooling
   stars: 5058
   stats:
-    stars: 5179
+    stars: 5178
     contributors: 392
     last_activity: v1.2.2 (Oct 28, 2026)
     archived: false
-    updated_at: '2026-12-28T22:42:54Z'
+    updated_at: '2026-12-31T21:13:05Z'
     language: Rust
 - name: mobile_app
   repo: anonmesh/mobile_app
@@ -2337,11 +2337,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3813
+    stars: 3818
     contributors: 1
     last_activity: Last commit (Dec 17, 2026)
     archived: false
-    updated_at: '2026-12-31T18:16:13Z'
+    updated_at: '2027-01-01T04:50:39Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list
@@ -2765,11 +2765,11 @@ repositories:
   category: DeFi
   stars: 127
   stats:
-    stars: 126
+    stars: 125
     contributors: 9
     last_activity: v1.1.0 (Nov 11, 2026)
     archived: false
-    updated_at: '2026-11-12T11:42:10Z'
+    updated_at: '2026-12-31T21:13:10Z'
     language: Go
 - name: agentinu
   repo: tow3web3/agentinu
@@ -2895,11 +2895,11 @@ repositories:
   category: Wallets & Mobile
   stars: 225
   stats:
-    stars: 581
+    stars: 611
     contributors: 1
     last_activity: Last commit (Dec 31, 2026)
     archived: false
-    updated_at: '2026-12-31T00:27:13Z'
+    updated_at: '2027-01-01T04:42:18Z'
     language: Rust
 - name: memecoin-paper-trading
   repo: blixtrade/memecoin-paper-trading
@@ -2922,11 +2922,11 @@ repositories:
   category: DeFi
   stars: 97
   stats:
-    stars: 175
-    contributors: 54
+    stars: 177
+    contributors: 55
     last_activity: v.2.0 (Dec 22, 2026)
     archived: false
-    updated_at: '2026-12-31T17:40:58Z'
+    updated_at: '2027-01-01T03:32:27Z'
     language: Python
 - name: solathon
   repo: GitBolt/solathon
