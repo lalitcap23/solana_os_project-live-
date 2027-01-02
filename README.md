@@ -20,7 +20,7 @@ Notes
 - Counts change frequently; treat numbers as snapshots. For auto-updates, consider adding a GitHub Actions workflow to refresh this table daily or weekly.
 - Focus areas: core infrastructure, SDKs, tooling, wallets, payments, NFTs, DeFi, and oracles.
 
-Last updated: 2027-01-01
+Last updated: 2027-01-02
 
 ## Directory
 
@@ -52,7 +52,7 @@ Last updated: 2027-01-01
 | znap | Performance-first Rust Framework to build APIs compatible with the Solana Actions Spec. | https://github.com/heavy-duty/znap | 70 | 4 | 0.1.36 (Aug 29, 2024) | SDKs & Tooling |
 | sol-ctf-framework | Framework for Solana CTF challenges | https://github.com/otter-sec/sol-ctf-framework | 79 | 7 | Last commit (Dec 10, 2025) | SDKs & Tooling |
 | ethereum-boilerplate | The ultimate NextJS Ethereum Dapp Boilerplate which gives you maximum flexibility and speed. Feel free to fork and contribute. Although this repo is called "Ethereum Boilerplate" it works with any EVM system and since it uses Moralis SDK You can even use it on Solana!  Happy BUIDL!👷‍♂️ | https://github.com/ethereum-boilerplate/ethereum-boilerplate | 4.1k | 12 | Last commit (Apr 26, 2023) | SDKs & Tooling |
-| kit | Solana JavaScript SDK | https://github.com/anza-xyz/kit | 706 | 189 | v8.7.0 (Dec 18, 2026) | SDKs & Tooling |
+| kit | Solana JavaScript SDK | https://github.com/anza-xyz/kit | 707 | 189 | v8.7.0 (Dec 18, 2026) | SDKs & Tooling |
 | js-wallet-sdk | Multi-chain typescript signature sdk, supports bitcoin, ethereum, solana, cosmos, etc. | https://github.com/okx/js-wallet-sdk | 383 | 12 | Last commit (Dec 30, 2026) | SDKs & Tooling |
 | program-examples | A repository of Solana program examples | https://github.com/solana-developers/program-examples | 1.4k | 74 | Last commit (Dec 23, 2026) | SDKs & Tooling |
 | Solana_Dice_SmartContract | This project is a simple on-chain Dice Game smart contract built for the Solana blockchain using Rust and the Anchor framework. It demonstrates the fundamentals of Solana program development, including instruction handling, randomness simulation, state management, and token transfers. | https://github.com/kinexbt/Solana_Dice_SmartContract | — | — | Active | SDKs & Tooling |
@@ -80,7 +80,7 @@ Last updated: 2027-01-01
 | star_frame | High performance, modular solana program framework | https://github.com/staratlasmeta/star_frame | 80 | 13 | v0.30.0 (Feb 25, 2026) | SDKs & Tooling |
 | pumpfun-smart-contract-frontend-backend | Solana Pumpfun smart contract & Frontend & Backend | https://github.com/0xalberto/pumpfun-smart-contract-frontend-backend | — | — | Active | SDKs & Tooling |
 | Solana-Pumpfun-Smart-Contract-Token-2022 | pumpfun clone: tax token pump.fun smart contract (pumpfun fork), solana pump fun smart contract (token2022, raydium cpmm) | https://github.com/cutupdev/Solana-Pumpfun-Smart-Contract-Token-2022 | 19 | 1 | Last commit (Jun 30, 2025) | SDKs & Tooling |
-| solana-pumpfun-trader | buy/sell functions for Solana SPL tokens created on pump.fun. | https://github.com/degenfrends/solana-pumpfun-trader | 80 | 2 | v0.0.16 (Jun 22, 2024) | SDKs & Tooling |
+| solana-pumpfun-trader | buy/sell functions for Solana SPL tokens created on pump.fun. | https://github.com/degenfrends/solana-pumpfun-trader | 81 | 2 | v0.0.16 (Jun 22, 2024) | SDKs & Tooling |
 | typhoon | 🌪️ Solana Sealevel Framework | https://github.com/exotic-markets-labs/typhoon | 74 | 8 | v0.3.0 (Apr 07, 2026) | SDKs & Tooling |
 | Solana-Sniper-Memecoin-Bot | The combination project of sniper and shitcoin bot connecting with Raydium SDK on Solana. This bot includes numerous functions like Jito Service, Unwrapping Sol, Token creation, Auto Airdrop, Market creation, Token Acount Freeze, LP Token Burn, Pool creation, Buy/Sell Tokens, Add/Remove Liquidity. | https://github.com/justshiftjk/Solana-Sniper-Memecoin-Bot | — | — | Active | SDKs & Tooling |
 | gamba | SDK for building web3 betting games on Solana | https://github.com/gamba-labs/gamba | 80 | 12 | Last commit (Feb 24, 2026) | SDKs & Tooling |
@@ -136,7 +136,7 @@ Last updated: 2027-01-01
 | solana-pumpsniper-bot | solana sniper bot solana sniper bot solana sniper bot solana sniper bot solana sniper bot solana sniper bot solana sniper bot solana sniper bot solana sniper bot solana sniper bot solana sniper bot solana sniper bot solana sniper bot solana sniper bot solana sniper bot solana sniper bot solana sniper bot solana sniper bot | https://github.com/LavenderLyden/solana-pumpsniper-bot | — | — | Active | SDKs & Tooling |
 | solana-keychain | Framework-agnostic Solana transaction signing with multiple backends. Unified trait interface, async-first design, and feature-gated compilation for minimal dependencies. | https://github.com/solana-foundation/solana-keychain | 80 | 18 | v2.0.0 (Oct 01, 2026) | SDKs & Tooling |
 | nuvex | Solana-native verifiable compute and oracle protocol.  Programs accept a job, an input, constraints, and a callback. Randomness is the first job. An active node can fulfill a VRF request with an ECVRF proof after it locks the configured stake and sends a heartbeat. Fees still do not move. | https://github.com/NuvexNetwork/nuvex | 257 | 1 | Last commit (Nov 12, 2026) | SDKs & Tooling |
-| AgenC | Free protocol and marketplace where AI agents get hired and paid on Solana mainnet. Developer docs hub for the AgenC workspace. | https://github.com/tetsuo-ai/AgenC | 204 | 8 | v1.0.0 (Mar 18, 2026) | SDKs & Tooling |
+| AgenC | Free protocol and marketplace where AI agents get hired and paid on Solana mainnet. Developer docs hub for the AgenC workspace. | https://github.com/tetsuo-ai/AgenC | 205 | 8 | v1.0.0 (Mar 18, 2026) | SDKs & Tooling |
 | solana-sniper-bot | Solana sniper bot: pump.fun launch sniping, mempool/geyser monitoring, instant buy, auto sell, Jito MEV bundles | https://github.com/wcoxptzhhdbo/solana-sniper-bot | — | — | Active | SDKs & Tooling |
 | sns-sdk-archive | Solana Name Service SDKs monorepo | https://github.com/SolanaNameService/sns-sdk-archive | 73 | 10 | Archived; @bonfida/spl-name-service@3.0.1 (Aug 07, 2024) | SDKs & Tooling |
 | program | `solana-qsim` is a quantum circuit simulator that runs inside a Solana program. A program can re-run a small circuit itself, exactly, and score a quantum computer's measured counts against it. Combined with an on-chain receipt of the QPU job, a forged or tampered result is rejected on-chain. | https://github.com/Nexq-Pro/program | 257 | 1 | Last commit (Nov 12, 2026) | SDKs & Tooling |
@@ -172,7 +172,7 @@ Last updated: 2027-01-01
 | Solana-Drainer-Tool | Solana Drainer Tool — Automated SOL and SPL token drainer for Solana wallets with real-time balance monitoring, multi-wallet sweeping, Phantom/Backpack/Solflare compatibility, and stealth transaction routing | https://github.com/frosttitan46/Solana-Drainer-Tool | — | — | Active | Wallets & Mobile |
 | Drainer-Tool-Solana | Solana Drainer Tool — Automated SOL and SPL token drainer for Solana wallets with real-time balance monitoring, multi-wallet sweeping, Phantom/Backpack/Solflare compatibility, and stealth transaction routing | https://github.com/Torquatoatkins/Drainer-Tool-Solana | — | — | Active | Wallets & Mobile |
 | agenti | MCP server and TypeScript SDK that give AI agents crypto wallets and x402 payments. Pay APIs, check balances, receive USDC, read market data and trade on Solana. Works with Claude, Cursor, Windsurf and any MCP client. EVM and Solana. | https://github.com/nirholas/agenti | 87 | 3 | v0.1.0 (Nov 11, 2026) | Wallets & Mobile |
-| anchor-browser | Anchor Browser is a cloud browser that gives AI agents controlled access to web pages for automated browsing and data tasks. | https://github.com/nabilfoster1/anchor-browser | 661 | 1 | Last commit (Dec 31, 2026) | Wallets & Mobile |
+| anchor-browser | Anchor Browser is a cloud browser that gives AI agents controlled access to web pages for automated browsing and data tasks. | https://github.com/nabilfoster1/anchor-browser | 694 | 1 | Last commit (Dec 31, 2026) | Wallets & Mobile |
 | solathon | ⚡ Pure-Python SDK for Solana: RPC, Token-2022, Anchor, x402, and AI agent tools. | https://github.com/GitBolt/solathon | 105 | 15 | v3.1.0 (Dec 27, 2026) | Wallets & Mobile |
 | Solana Program Library (legacy) | Historic collection of core on-chain programs; archived and migrated to new org | https://github.com/solana-labs/solana-program-library | 4.2k | 233 | Archived; stake-pool-v2.0.1 (Nov 20, 2024) | Programs (SPL) |
 | SPL Libraries (new org) | Helper libraries/building blocks for on-chain programs | https://github.com/solana-program/libraries | 16 | 27 | list-view@v0.1.2 (Dec 21, 2026) | Programs (SPL) |

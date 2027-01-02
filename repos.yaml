@@ -5,11 +5,11 @@ repositories:
     transitioned to Agave
   category: Infrastructure
   stats:
-    stars: 14972
+    stars: 14970
     contributors: 351
     last_activity: v1.18.26 (Oct 12, 2024)
     archived: true
-    updated_at: '2026-12-31T22:41:43Z'
+    updated_at: '2027-01-02T01:47:02Z'
     language: Rust
 - name: Agave (validator)
   repo: anza-xyz/agave
@@ -51,11 +51,11 @@ repositories:
     as @solana/kit)
   category: SDKs & Tooling
   stats:
-    stars: 2783
+    stars: 2784
     contributors: 135
     last_activity: v3.2.1 (Nov 10, 2026)
     archived: false
-    updated_at: '2026-12-29T14:11:59Z'
+    updated_at: '2027-01-02T02:26:42Z'
     language: TypeScript
 - name: Wallet Adapter
   repo: anza-xyz/wallet-adapter
@@ -288,11 +288,11 @@ repositories:
   category: SDKs & Tooling
   stars: 511
   stats:
-    stars: 706
+    stars: 707
     contributors: 189
     last_activity: v8.7.0 (Dec 18, 2026)
     archived: false
-    updated_at: '2026-12-30T11:32:47Z'
+    updated_at: '2027-01-02T02:26:51Z'
     language: TypeScript
 - name: js
   repo: metaplex-foundation/js
@@ -1186,11 +1186,11 @@ repositories:
   category: SDKs & Tooling
   stars: 70
   stats:
-    stars: 80
+    stars: 81
     contributors: 2
     last_activity: v0.0.16 (Jun 22, 2024)
     archived: false
-    updated_at: '2026-12-30T03:21:09Z'
+    updated_at: '2027-01-01T23:08:17Z'
     language: TypeScript
 - name: typhoon
   repo: exotic-markets-labs/typhoon
@@ -2337,11 +2337,11 @@ repositories:
   category: SDKs & Tooling
   stars: 149
   stats:
-    stars: 3821
+    stars: 3822
     contributors: 1
     last_activity: Last commit (Dec 17, 2026)
     archived: false
-    updated_at: '2027-01-01T19:05:28Z'
+    updated_at: '2027-01-02T03:42:25Z'
     language: null
 - name: solana-programs-list
   repo: aarjn/solana-programs-list
@@ -2619,11 +2619,11 @@ repositories:
   category: SDKs & Tooling
   stars: 197
   stats:
-    stars: 204
+    stars: 205
     contributors: 8
     last_activity: v1.0.0 (Mar 18, 2026)
     archived: false
-    updated_at: '2026-12-30T23:47:27Z'
+    updated_at: '2027-01-01T22:15:22Z'
     language: TypeScript
 - name: memecoin-trading-bot
   repo: slightlyuseless/memecoin-trading-bot
@@ -2895,11 +2895,11 @@ repositories:
   category: Wallets & Mobile
   stars: 225
   stats:
-    stars: 661
+    stars: 694
     contributors: 1
     last_activity: Last commit (Dec 31, 2026)
     archived: false
-    updated_at: '2027-01-01T18:53:04Z'
+    updated_at: '2027-01-02T02:31:50Z'
     language: Rust
 - name: memecoin-paper-trading
   repo: blixtrade/memecoin-paper-trading
